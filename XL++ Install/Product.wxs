@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi"
+     xmlns:util="http://schemas.microsoft.com/wix/UtilExtension"
+     xmlns:ui="http://schemas.microsoft.com/wix/UIExtension">
+
+	<?define UpgradeCode = {CA73FCE7-C8E0-451D-898F-8342CECC439D}?>
+	
+	<Product
+		Id="*"
+		Name="XL++"
+		Language="1033"
+		Version="$(var.BuildVersion)"
+		Manufacturer="XLRater Consulting Services Pvt Ltd"
+		UpgradeCode="{26756BE2-331F-4569-81FC-296438528EFB}">
+
+
+
+		<Package
+			InstallerVersion="500"
+			Compressed="yes"
+			InstallScope="perMachine"
+			InstallPrivileges="elevated"/>
+
+		<MediaTemplate EmbedCab="yes"/>
+
+		<!-- Faster installs -->
+		<Property Id="MSIFASTINSTALL" Value="7"/>
+
+		<!-- ARP install location -->
+		<Property Id="ARPINSTALLLOCATION" Secure="yes"/>
+		
+		<SetProperty
+			Id="ARPINSTALLLOCATION"
+			Value="[INSTALLFOLDER]"
+			After="CostFinalize"/>
+
+		<!-- ARP info -->
+		<Property Id="ARPURLINFOABOUT" Value="https://www.xlplusplus.com"/>
+		<Property Id="ARPHELPLINK" Value="https://www.xlplusplus.com/contact.php"/>
+		<Property Id="ARPCONTACT" Value="XL++ Support"/>
+
+		<!-- Major Upgrade -->
+		<MajorUpgrade
+			DowngradeErrorMessage="A newer version of XL++ is already installed."
+			AllowDowngrades="no"/>
+		
+		
+		<!-- Close Excel -->
+		<util:CloseApplication
+			Id="CloseExcel"
+			Target="EXCEL.EXE"
+			Description="Microsoft Excel must be closed to install XL++."
+			CloseMessage="yes"
+			RebootPrompt="no"/>
+
+		<!-- Installer icon -->
+		<Icon Id="XL.ico" SourceFile="$(var.ProjectDir)\Assets\XL.ico"/>
+		<Property Id="ARPPRODUCTICON" Value="XL.ico"/>
+
+		<!-- ================================================= -->
+		<!-- INSTALLER UI -->
+		<!-- ================================================= -->
+
+		<UI>
+
+			<UIRef Id="WixUI_Mondo"/>
+			<UIRef Id="WixUI_Common"/>
+			<UIRef Id="WixUI_ErrorProgressText"/>
+
+			<!-- Register custom dialog -->
+			<DialogRef Id="XLUserRegDialog"/>
+
+			<!-- Insert registration screen -->
+			<Publish Dialog="WelcomeDlg"
+					 Control="Next"
+					 Event="NewDialog"
+					 Value="XLUserRegDialog"
+					 Order="2">1</Publish>
+
+			<!-- Back to Welcome -->
+			<Publish Dialog="XLUserRegDialog"
+					 Control="BackButton"
+					 Event="NewDialog"
+					 Value="WelcomeDlg">1</Publish>
+
+			<!-- Continue only if key valid -->
+			<Publish Dialog="XLUserRegDialog"
+					 Control="NextButton"
+					 Event="NewDialog"
+					 Value="LicenseAgreementDlg">
+				PRODUCTKEY_VALIDATION_SUCCESS = "1"
+			</Publish>
+
+			<!-- License back to registration -->
+			<Publish Dialog="LicenseAgreementDlg"
+					 Control="Back"
+					 Event="NewDialog"
+					 Value="XLUserRegDialog">1</Publish>
+
+		</UI>
+
+		<!-- ================================================= -->
+		<!-- UI Assets -->
+		<!-- ================================================= -->
+
+		<WixVariable Id="WixUIBannerBmp"
+					 Value="$(var.ProjectDir)\Assets\Banner.bmp"/>
+
+		<WixVariable Id="WixUISideBarBmp"
+					 Value="$(var.ProjectDir)\Assets\SidePanel.bmp"/>
+
+		<WixVariable Id="WixUIDialogBmp"
+					 Value="$(var.ProjectDir)\Assets\Background.bmp"/>
+
+		<WixVariable Id="WixUILicenseRtf"
+					 Value="$(var.ProjectDir)\Assets\EULA.rtf"/>
+
+		<!-- ================================================= -->
+		<!-- FEATURES -->
+		<!-- ================================================= -->
+
+		<Feature Id="ProductFeature"
+				 Title="XL++ Install"
+				 Level="1">
+
+			<ComponentGroupRef Id="PublishedComponents"/>
+			<ComponentGroupRef Id="ProductComponents"/>
+
+			<ComponentRef Id="Registry_XL_Addin"/>
+			<ComponentRef Id="RemoveOldAddins"/>
+			<ComponentRef Id="ExamplesComponent"/>
+
+			<ComponentGroupRef Id="PythonEmbedHarvest"/>
+			<ComponentGroupRef Id="PythonScriptsHarvest"/>
+
+			<ComponentRef Id="cmp_ai_runtime_zip"/>
+
+		</Feature>
+
+	</Product>
+	
+	
+
+</Wix>

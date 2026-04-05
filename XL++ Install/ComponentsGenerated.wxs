@@ -1,0 +1,323 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+    <Fragment>
+        <DirectoryRef Id="INSTALLFOLDER">
+            <Component Id="cmp6BEFD19D9499B2322C96EAF9E8A72E3A" Guid="*">
+                <File Id="filC3656AAFD579BD19F661C5D282886348" KeyPath="yes" Source="$(var.BasePath)\BouncyCastle.Cryptography.dll" />
+            </Component>
+            <Component Id="cmp55049B7D6B78B44AF2D9B378BE9527A8" Guid="*">
+                <File Id="fil5CD6B4A40CF9EACD2C8D3BAAB7461804" KeyPath="yes" Source="$(var.BasePath)\BouncyCastle.Cryptography.xml" />
+            </Component>
+            <Component Id="cmpBE5775D45D0FEC4DB124BAA0B2CE3C98" Guid="*">
+                <File Id="filDBB468E868424AA0E5CD98FF2DA356B6" KeyPath="yes" Source="$(var.BasePath)\Chart.html" />
+            </Component>
+            <Component Id="cmp2B5650CCF0E83158A02AFB4A7BA9D4D6" Guid="*">
+                <File Id="fil58B158745B1859F29369881F7028E3D9" KeyPath="yes" Source="$(var.BasePath)\DuckDB.NET.Bindings.dll" />
+            </Component>
+            <Component Id="cmp95E7CFABDF7E3F413B5171D71DBA613E" Guid="*">
+                <File Id="fil423769F124FECDF6EF3BEAA8F49A4325" KeyPath="yes" Source="$(var.BasePath)\DuckDB.NET.Bindings.pdb" />
+            </Component>
+            <Component Id="cmp89419A6EE4F4CA1495CC36D5514CCAF9" Guid="*">
+                <File Id="fil0AF07659486A82F93031358216682726" KeyPath="yes" Source="$(var.BasePath)\DuckDB.NET.Data.dll" />
+            </Component>
+            <Component Id="cmp1B9492457A58B393D6AA7A422E566D8A" Guid="*">
+                <File Id="fil33F8345FF8B1F0606CD8A6FDCCCB5F4C" KeyPath="yes" Source="$(var.BasePath)\DuckDB.NET.Data.pdb" />
+            </Component>
+            <Component Id="cmp20E5A82EE1F53BB560782568696E50EF" Guid="*">
+                <File Id="fil2E537F5E44EFF72FBE1AF325D6F073A2" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Bcl.AsyncInterfaces.dll" />
+            </Component>
+            <Component Id="cmp7193E8625499A1E57AB8F6FB639AF77E" Guid="*">
+                <File Id="fil8ADF3549A0666A0BC8FAB94FCFB6061B" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Bcl.AsyncInterfaces.xml" />
+            </Component>
+            <Component Id="cmp198468A4AE980CD6955CB6EB86083726" Guid="*">
+                <File Id="fil02E4E4D119BFC4831CEA5A71F1288443" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Extensions.DependencyInjection.Abstractions.dll" />
+            </Component>
+            <Component Id="cmpF08BAABF816E010E20B6A360FAA27013" Guid="*">
+                <File Id="fil6C6309A6DB3B3B66BCF6F32C611CEF4B" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Extensions.DependencyInjection.Abstractions.xml" />
+            </Component>
+            <Component Id="cmp8C674FD6A69988A60A77A4CEE0F53781" Guid="*">
+                <File Id="fil72342637E9F74EE945317D4603CEBA2F" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Extensions.Logging.Abstractions.dll" />
+            </Component>
+            <Component Id="cmpF86691A4474DF1D5FA90464126E31553" Guid="*">
+                <File Id="fil996CB54247B2482DFF8B3E8BFFBAA8FD" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Extensions.Logging.Abstractions.xml" />
+            </Component>
+            <Component Id="cmpADCE48FF76E53DAC76A025E7648FD219" Guid="*">
+                <File Id="filC534544B7397ACDA78680FA5A82ABBDC" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Office.Tools.Common.v4.0.Utilities.dll" />
+            </Component>
+            <Component Id="cmp85F8794D2902A0306A4AA6D92A05B863" Guid="*">
+                <File Id="filE3E09B5E0DA94F47ADD09BB15821FE2F" KeyPath="yes" Source="$(var.BasePath)\Microsoft.SharePoint.Client.dll" />
+            </Component>
+            <Component Id="cmpD9ACA2EF697D264AB5E4B79FA95711E4" Guid="*">
+                <File Id="fil7755FBFE21A6087F7B121F3CD06B9B1C" KeyPath="yes" Source="$(var.BasePath)\Microsoft.SharePoint.Client.Runtime.dll" />
+            </Component>
+            <Component Id="cmp57D856C08E480EBC080FF86FAEB1DDA3" Guid="*">
+                <File Id="fil75A9AC5DE23858DE4AD4EE64AEAE4B4A" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Web.WebView2.Core.dll" />
+            </Component>
+            <Component Id="cmpA9C0A5064C7652736B794F30EB0F0482" Guid="*">
+                <File Id="filFAFCF00A105B7F2D9F8CF5F97A7F969E" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Web.WebView2.Core.xml" />
+            </Component>
+            <Component Id="cmp52904F0CB40D279B8F2C7E92B0EFE70C" Guid="*">
+                <File Id="fil5CCB07B1FCCECF7CA118B8F160F410A7" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Web.WebView2.Wpf.dll" />
+            </Component>
+            <Component Id="cmp0C051A17C01ED8AB5F70EF67C876BF4A" Guid="*">
+                <File Id="filF31FDF0BFC806D040F41E6C9DD682172" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Web.WebView2.Wpf.xml" />
+            </Component>
+            <Component Id="cmp43984E66F2A9DD89F93CF7035D8989A0" Guid="*">
+                <File Id="filD88CABA6D1DF77999CB7D426C4B617A4" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Win32.TaskScheduler.dll" />
+            </Component>
+            <Component Id="cmp08AF6F09151836641FA7AB5776CEF105" Guid="*">
+                <File Id="fil95DD99F610362C6190FF14BB3C403053" KeyPath="yes" Source="$(var.BasePath)\Microsoft.Win32.TaskScheduler.xml" />
+            </Component>
+            <Component Id="cmpBC4FC00A26E7D32479D42D3411317FC5" Guid="*">
+                <File Id="fil90A8AAD9FC612906D405476D61CEA3F4" KeyPath="yes" Source="$(var.BasePath)\Newtonsoft.Json.dll" />
+            </Component>
+            <Component Id="cmp125C379E185231EFADA4CB4301BD0A9E" Guid="*">
+                <File Id="fil3A2F44A7730E98D18E0948B3261DFABD" KeyPath="yes" Source="$(var.BasePath)\Newtonsoft.Json.xml" />
+            </Component>
+            <Component Id="cmpA5E215C9BBF1CAA9E046657ABBBDCC5D" Guid="*">
+                <File Id="fil3AFA0D937FF90894A756CA4C2CF0DC38" KeyPath="yes" Source="$(var.BasePath)\Renci.SshNet.dll" />
+            </Component>
+            <Component Id="cmp1966D043A58A3F77508F609F750D13F3" Guid="*">
+                <File Id="filBD38600BDF204EDCFC6D4371C7F2456F" KeyPath="yes" Source="$(var.BasePath)\Renci.SshNet.xml" />
+            </Component>
+            <Component Id="cmpA748C45814948C0E47F0962CF5A9E2C5" Guid="*">
+                <File Id="filAF63FF48A59E0E5E7F49BFD1CBBB0CC3" KeyPath="yes" Source="$(var.BasePath)\System.Buffers.dll" />
+            </Component>
+            <Component Id="cmp43B367B7670D98D184AF521921EF1F06" Guid="*">
+                <File Id="fil847587E301997E5BCE3BEE66F570E914" KeyPath="yes" Source="$(var.BasePath)\System.Buffers.xml" />
+            </Component>
+            <Component Id="cmpE722E076AB8486E4A4F24B01268787A2" Guid="*">
+                <File Id="fil92FE767CE7126933F4E9DEEEBAAE9354" KeyPath="yes" Source="$(var.BasePath)\System.Diagnostics.DiagnosticSource.dll" />
+            </Component>
+            <Component Id="cmp299758116F7BAC310E78738F4C506766" Guid="*">
+                <File Id="fil660A99480C59BF3844A26EBA1559FEDA" KeyPath="yes" Source="$(var.BasePath)\System.Diagnostics.DiagnosticSource.xml" />
+            </Component>
+            <Component Id="cmp3FBAA4F0E15CB461BBF307C1077AE778" Guid="*">
+                <File Id="filBED3624721344349970AE07B226C9796" KeyPath="yes" Source="$(var.BasePath)\System.Formats.Asn1.dll" />
+            </Component>
+            <Component Id="cmp63D1CD6C93004675C9F970D9229501A7" Guid="*">
+                <File Id="fil06C65622BF886F2E071679056E12B37C" KeyPath="yes" Source="$(var.BasePath)\System.Formats.Asn1.xml" />
+            </Component>
+            <Component Id="cmp642ED5B0D0BD1F16347D1310992C55A0" Guid="*">
+                <File Id="filFA1D7EC932018D1CCB80F9F43D328009" KeyPath="yes" Source="$(var.BasePath)\System.Memory.dll" />
+            </Component>
+            <Component Id="cmpCA76CA3139BC1AFF84F4D7B62A0A2E50" Guid="*">
+                <File Id="fil15AAA59830C5BBED182F2B20C24EED09" KeyPath="yes" Source="$(var.BasePath)\System.Memory.xml" />
+            </Component>
+            <Component Id="cmp89AE5ECEB789ECF60BE6CC568D60B2F9" Guid="*">
+                <File Id="fil07CC506FCE6F39AF87379627460A5FFB" KeyPath="yes" Source="$(var.BasePath)\System.Numerics.Vectors.dll" />
+            </Component>
+            <Component Id="cmp7F4E1743772CD37619404A9AC36DC178" Guid="*">
+                <File Id="fil38F381E638DECC1D77506EC6574A8C81" KeyPath="yes" Source="$(var.BasePath)\System.Numerics.Vectors.xml" />
+            </Component>
+            <Component Id="cmpAFCF21A15F6EDA45A32D147050609285" Guid="*">
+                <File Id="filAE286E96EA00902BC284AEBF3030D6E4" KeyPath="yes" Source="$(var.BasePath)\System.Runtime.CompilerServices.Unsafe.dll" />
+            </Component>
+            <Component Id="cmpC91BFEFF501F5C69C8F325CE32921C40" Guid="*">
+                <File Id="filB829C3862F1FEA164719D0F8015AAD50" KeyPath="yes" Source="$(var.BasePath)\System.Runtime.CompilerServices.Unsafe.xml" />
+            </Component>
+            <Component Id="cmpB3AE432D48BF3A5AB43C6DAF12AB454A" Guid="*">
+                <File Id="filF7CF33617C2B93F6EEF50C0DEB533B07" KeyPath="yes" Source="$(var.BasePath)\System.Threading.Tasks.Extensions.dll" />
+            </Component>
+            <Component Id="cmp6D1BF809CBAFF13493F3C31E9CCBBD48" Guid="*">
+                <File Id="fil5DCD112CC1157C7EB5EC973F77EBA411" KeyPath="yes" Source="$(var.BasePath)\System.Threading.Tasks.Extensions.xml" />
+            </Component>
+            <Component Id="cmp3A99A623A71A716A198559E0C9D59400" Guid="*">
+                <File Id="filE6242AE03AF2509440ADF395C76688A4" KeyPath="yes" Source="$(var.BasePath)\System.ValueTuple.dll" />
+            </Component>
+            <Component Id="cmp3CB336CC9A7ABEC22188019C0B8C822B" Guid="*">
+                <File Id="fil0C6E498CF1AA5BB2D5734493C0731B02" KeyPath="yes" Source="$(var.BasePath)\XLPlusPlus.dll" />
+            </Component>
+            <Component Id="cmp98FB1FB2D87D9B60937C45CE83B3B394" Guid="*">
+                <File Id="fil1896B4515777092BF52CDAA90A9D5120" KeyPath="yes" Source="$(var.BasePath)\XLPlusPlus.dll.config" />
+            </Component>
+            <Component Id="cmpD143369F333C0B88B16E760ACB288E08" Guid="*">
+                <File Id="filE21109922057AFECBF990CF32891098F" KeyPath="yes" Source="$(var.BasePath)\XLPlusPlus.dll.manifest" />
+            </Component>
+            <Component Id="cmp303DF126D096DB88F46631727213C357" Guid="*">
+                <File Id="fil1085676C29034059C3EA58EC095CF289" KeyPath="yes" Source="$(var.BasePath)\XLPlusPlus.pdb" />
+            </Component>
+            <Component Id="cmpCE61029F1441B0A3B5B22AC73F2BB37C" Guid="*">
+                <File Id="fil4FABDEFCF8F84EB993A4C797ADC4F2A1" KeyPath="yes" Source="$(var.BasePath)\XLPlusPlus.vsto" />
+            </Component>
+            <Component Id="cmpCB4F709512C21AB9554BF8D4F6951256" Guid="*">
+                <File Id="fil413360836590246DBB8BD0901B1DF0E4" KeyPath="yes" Source="$(var.BasePath)\XLRaterContracts.dll" />
+            </Component>
+            <Component Id="cmp0D10FBAE4BA51F1999FFE210BEC9127B" Guid="*">
+                <File Id="fil29902EB50B46B4A690DEDE4F452D3304" KeyPath="yes" Source="$(var.BasePath)\XLRaterContracts.pdb" />
+            </Component>
+            <Component Id="cmp194CAA66FE9B6E9BD9BE41363E153CA4" Guid="*">
+                <File Id="fil2BC3010BAA45F5E077B7DCF2D7042E59" KeyPath="yes" Source="$(var.BasePath)\XLRaterCore.dll" />
+            </Component>
+            <Component Id="cmp416DF3787CE96FDF51272ADB0E8DF7F7" Guid="*">
+                <File Id="filA5776B0322793EA316D2D3A019C1347A" KeyPath="yes" Source="$(var.BasePath)\XLRaterCore.dll.config" />
+            </Component>
+            <Component Id="cmpCC931671DEE20EDDD03411A21882527F" Guid="*">
+                <File Id="filB3D8670B51D3608B48B9789B0497DDB8" KeyPath="yes" Source="$(var.BasePath)\XLRaterCore.pdb" />
+            </Component>
+            <Component Id="cmp32C9ECBDBA6314FCF0D4EB8D7D07C0F5" Guid="*">
+                <File Id="filEE6F414938E3AF06AD7192A4967B719B" KeyPath="yes" Source="$(var.BasePath)\XLRaterUI.exe" />
+            </Component>
+            <Component Id="cmpC0D40ACABCEEF2CC190EED52FC0C83F2" Guid="*">
+                <File Id="fil6BAC0CFDED8B1908E7D517ED2CC964AE" KeyPath="yes" Source="$(var.BasePath)\XLRaterUI.exe.config" />
+            </Component>
+            <Component Id="cmp79ED5121EF19B2F3E80B229293DA1FFB" Guid="*">
+                <File Id="fil8E62A9A3C52132A66D4E9768B0E223E4" KeyPath="yes" Source="$(var.BasePath)\XLRaterUI.pdb" />
+            </Component>
+            <Directory Id="dir242DC17B8DFC53C13CAF172FC08B730A" Name="de">
+                <Component Id="cmp899508076A55BF753F74CB0DFA5743E3" Guid="*">
+                    <File Id="filD54B0D32E6618AD0E9082F3C7288DF3B" KeyPath="yes" Source="$(var.BasePath)\de\Microsoft.Win32.TaskScheduler.resources.dll" />
+                </Component>
+            </Directory>
+            <Directory Id="dir9AE38F4F5CB5E565E774521E138F44FD" Name="es">
+                <Component Id="cmp5A7026E0896D194B82895F7742EE8E12" Guid="*">
+                    <File Id="filD9A4BF39D17EB61C5211DDC46DB00008" KeyPath="yes" Source="$(var.BasePath)\es\Microsoft.Win32.TaskScheduler.resources.dll" />
+                </Component>
+            </Directory>
+            <Directory Id="dirB55DFDA91FEE7CCCBC65CA7493B75748" Name="fr">
+                <Component Id="cmpB448414C7B3963A581067103B898A290" Guid="*">
+                    <File Id="filA5C066B28245C75C64533E4E70637BFD" KeyPath="yes" Source="$(var.BasePath)\fr\Microsoft.Win32.TaskScheduler.resources.dll" />
+                </Component>
+            </Directory>
+            <Directory Id="dir45DE18DD71F3E8DD6BE4A0E2B48778C8" Name="it">
+                <Component Id="cmpA2349B128022FD9468B4B0472DF8814A" Guid="*">
+                    <File Id="filA9D742E425F8D28208EA368E72789A62" KeyPath="yes" Source="$(var.BasePath)\it\Microsoft.Win32.TaskScheduler.resources.dll" />
+                </Component>
+            </Directory>
+            <Directory Id="dir997B58958EFAE06BB705E870622AB899" Name="ja">
+                <Component Id="cmp3D72238A6D7AD92E0D5021F0EC29151C" Guid="*">
+                    <File Id="fil620F9558364F78A25725638DA9035310" KeyPath="yes" Source="$(var.BasePath)\ja\Microsoft.Win32.TaskScheduler.resources.dll" />
+                </Component>
+            </Directory>
+            <Directory Id="dirB13CA77778F27442912A16117EDCE831" Name="Native">
+                <Component Id="cmp9E547E1DC7C8E98A748F2644E59E8D19" Guid="*">
+                    <File Id="fil1DE0305C099560208594FB0CEDFD228A" KeyPath="yes" Source="$(var.BasePath)\Native\duckdb.dll" />
+                </Component>
+            </Directory>
+            <Directory Id="dirB6C57608593BDEA87B90E388CF59E0E8" Name="pl">
+                <Component Id="cmp3A774BB34CD3664183116E92839E312E" Guid="*">
+                    <File Id="filD9A2B76568404A4B8808FEB413DBCC95" KeyPath="yes" Source="$(var.BasePath)\pl\Microsoft.Win32.TaskScheduler.resources.dll" />
+                </Component>
+            </Directory>
+            <Directory Id="dirE9205C68F964857267FD3312DBFF9A91" Name="ru">
+                <Component Id="cmpC873D207335D245293F8991C675338F3" Guid="*">
+                    <File Id="fil964FE21AB56A95D400514F68DB5347E8" KeyPath="yes" Source="$(var.BasePath)\ru\Microsoft.Win32.TaskScheduler.resources.dll" />
+                </Component>
+            </Directory>
+            <Directory Id="dir58E8247E2885C01898CAD009F9EFD8BA" Name="runtimes">
+                <Directory Id="dirB9C75524282911E40C3C964A8836A714" Name="win-x64">
+                    <Directory Id="dir1F9DF9DD2FB29AE2942604FAC206D5C4" Name="native">
+                        <Component Id="cmpB9D685AE58FEB3A95799FCF678486AA2" Guid="*">
+                            <File Id="filDDB8C2AF8533464741631FC635DF1F70" KeyPath="yes" Source="$(var.BasePath)\runtimes\win-x64\native\WebView2Loader.dll" />
+                        </Component>
+                    </Directory>
+                </Directory>
+            </Directory>
+            <Directory Id="dirAD6921DA4A2CCB81236D993D67BF44A2" Name="Schemas">
+                <Component Id="cmpCDD2712BACA2F563C211394C896529E6" Guid="*">
+                    <File Id="filFBA4B5276B266830926F99CF7B8EC521" KeyPath="yes" Source="$(var.BasePath)\Schemas\CleaningResult.v1.json" />
+                </Component>
+                <Component Id="cmp9D7F010C477F91F9C8E5A69B121E79FC" Guid="*">
+                    <File Id="fil207752AC3B2798EEDE985DCA9D61AFBA" KeyPath="yes" Source="$(var.BasePath)\Schemas\DataProfiler.v1.json" />
+                </Component>
+                <Component Id="cmp33D36F925AF050F0240EC68A377E73E9" Guid="*">
+                    <File Id="fil750F47AB51C7FF22BE3833AAA7FE9CA9" KeyPath="yes" Source="$(var.BasePath)\Schemas\RecommendationOutput.v1.json" />
+                </Component>
+            </Directory>
+            <Directory Id="dir8FBB04D7AB5FE55FCF40758128EC763E" Name="sv">
+                <Component Id="cmp46F534D4A96EBCEC3A215413CD503C6F" Guid="*">
+                    <File Id="fil417252A960AE9F73A56232157B353134" KeyPath="yes" Source="$(var.BasePath)\sv\Microsoft.Win32.TaskScheduler.resources.dll" />
+                </Component>
+            </Directory>
+            <Directory Id="dirE562A4656FE03253EA39D17E8127BA05" Name="tr">
+                <Component Id="cmpE83826CAE71515CD88AE3A3ED558DFCC" Guid="*">
+                    <File Id="filDCB7A9ACD169031800461AE0529179BB" KeyPath="yes" Source="$(var.BasePath)\tr\Microsoft.Win32.TaskScheduler.resources.dll" />
+                </Component>
+            </Directory>
+            <Directory Id="dir8C5E37FA87D1897FFB78337F53EB198C" Name="zh-CN">
+                <Component Id="cmpFA6D9FD1AAA2046A7577475784CE8BCC" Guid="*">
+                    <File Id="fil9AE873A7FEB47AAC64F449F1E25BB97F" KeyPath="yes" Source="$(var.BasePath)\zh-CN\Microsoft.Win32.TaskScheduler.resources.dll" />
+                </Component>
+            </Directory>
+            <Directory Id="dir083BC4C92455CD933FA93376E7459C85" Name="zh-Hant">
+                <Component Id="cmpD645C30459FCD3E6544F8CAF6388758A" Guid="*">
+                    <File Id="fil97D3E9833BD09665291FEB6C2247FF60" KeyPath="yes" Source="$(var.BasePath)\zh-Hant\Microsoft.Win32.TaskScheduler.resources.dll" />
+                </Component>
+            </Directory>
+        </DirectoryRef>
+    </Fragment>
+    <Fragment>
+        <ComponentGroup Id="PublishedComponents">
+            <ComponentRef Id="cmp6BEFD19D9499B2322C96EAF9E8A72E3A" />
+            <ComponentRef Id="cmp55049B7D6B78B44AF2D9B378BE9527A8" />
+            <ComponentRef Id="cmpBE5775D45D0FEC4DB124BAA0B2CE3C98" />
+            <ComponentRef Id="cmp2B5650CCF0E83158A02AFB4A7BA9D4D6" />
+            <ComponentRef Id="cmp95E7CFABDF7E3F413B5171D71DBA613E" />
+            <ComponentRef Id="cmp89419A6EE4F4CA1495CC36D5514CCAF9" />
+            <ComponentRef Id="cmp1B9492457A58B393D6AA7A422E566D8A" />
+            <ComponentRef Id="cmp20E5A82EE1F53BB560782568696E50EF" />
+            <ComponentRef Id="cmp7193E8625499A1E57AB8F6FB639AF77E" />
+            <ComponentRef Id="cmp198468A4AE980CD6955CB6EB86083726" />
+            <ComponentRef Id="cmpF08BAABF816E010E20B6A360FAA27013" />
+            <ComponentRef Id="cmp8C674FD6A69988A60A77A4CEE0F53781" />
+            <ComponentRef Id="cmpF86691A4474DF1D5FA90464126E31553" />
+            <ComponentRef Id="cmpADCE48FF76E53DAC76A025E7648FD219" />
+            <ComponentRef Id="cmp85F8794D2902A0306A4AA6D92A05B863" />
+            <ComponentRef Id="cmpD9ACA2EF697D264AB5E4B79FA95711E4" />
+            <ComponentRef Id="cmp57D856C08E480EBC080FF86FAEB1DDA3" />
+            <ComponentRef Id="cmpA9C0A5064C7652736B794F30EB0F0482" />
+            <ComponentRef Id="cmp52904F0CB40D279B8F2C7E92B0EFE70C" />
+            <ComponentRef Id="cmp0C051A17C01ED8AB5F70EF67C876BF4A" />
+            <ComponentRef Id="cmp43984E66F2A9DD89F93CF7035D8989A0" />
+            <ComponentRef Id="cmp08AF6F09151836641FA7AB5776CEF105" />
+            <ComponentRef Id="cmpBC4FC00A26E7D32479D42D3411317FC5" />
+            <ComponentRef Id="cmp125C379E185231EFADA4CB4301BD0A9E" />
+            <ComponentRef Id="cmpA5E215C9BBF1CAA9E046657ABBBDCC5D" />
+            <ComponentRef Id="cmp1966D043A58A3F77508F609F750D13F3" />
+            <ComponentRef Id="cmpA748C45814948C0E47F0962CF5A9E2C5" />
+            <ComponentRef Id="cmp43B367B7670D98D184AF521921EF1F06" />
+            <ComponentRef Id="cmpE722E076AB8486E4A4F24B01268787A2" />
+            <ComponentRef Id="cmp299758116F7BAC310E78738F4C506766" />
+            <ComponentRef Id="cmp3FBAA4F0E15CB461BBF307C1077AE778" />
+            <ComponentRef Id="cmp63D1CD6C93004675C9F970D9229501A7" />
+            <ComponentRef Id="cmp642ED5B0D0BD1F16347D1310992C55A0" />
+            <ComponentRef Id="cmpCA76CA3139BC1AFF84F4D7B62A0A2E50" />
+            <ComponentRef Id="cmp89AE5ECEB789ECF60BE6CC568D60B2F9" />
+            <ComponentRef Id="cmp7F4E1743772CD37619404A9AC36DC178" />
+            <ComponentRef Id="cmpAFCF21A15F6EDA45A32D147050609285" />
+            <ComponentRef Id="cmpC91BFEFF501F5C69C8F325CE32921C40" />
+            <ComponentRef Id="cmpB3AE432D48BF3A5AB43C6DAF12AB454A" />
+            <ComponentRef Id="cmp6D1BF809CBAFF13493F3C31E9CCBBD48" />
+            <ComponentRef Id="cmp3A99A623A71A716A198559E0C9D59400" />
+            <ComponentRef Id="cmp3CB336CC9A7ABEC22188019C0B8C822B" />
+            <ComponentRef Id="cmp98FB1FB2D87D9B60937C45CE83B3B394" />
+            <ComponentRef Id="cmpD143369F333C0B88B16E760ACB288E08" />
+            <ComponentRef Id="cmp303DF126D096DB88F46631727213C357" />
+            <ComponentRef Id="cmpCE61029F1441B0A3B5B22AC73F2BB37C" />
+            <ComponentRef Id="cmpCB4F709512C21AB9554BF8D4F6951256" />
+            <ComponentRef Id="cmp0D10FBAE4BA51F1999FFE210BEC9127B" />
+            <ComponentRef Id="cmp194CAA66FE9B6E9BD9BE41363E153CA4" />
+            <ComponentRef Id="cmp416DF3787CE96FDF51272ADB0E8DF7F7" />
+            <ComponentRef Id="cmpCC931671DEE20EDDD03411A21882527F" />
+            <ComponentRef Id="cmp32C9ECBDBA6314FCF0D4EB8D7D07C0F5" />
+            <ComponentRef Id="cmpC0D40ACABCEEF2CC190EED52FC0C83F2" />
+            <ComponentRef Id="cmp79ED5121EF19B2F3E80B229293DA1FFB" />
+            <ComponentRef Id="cmp899508076A55BF753F74CB0DFA5743E3" />
+            <ComponentRef Id="cmp5A7026E0896D194B82895F7742EE8E12" />
+            <ComponentRef Id="cmpB448414C7B3963A581067103B898A290" />
+            <ComponentRef Id="cmpA2349B128022FD9468B4B0472DF8814A" />
+            <ComponentRef Id="cmp3D72238A6D7AD92E0D5021F0EC29151C" />
+            <ComponentRef Id="cmp9E547E1DC7C8E98A748F2644E59E8D19" />
+            <ComponentRef Id="cmp3A774BB34CD3664183116E92839E312E" />
+            <ComponentRef Id="cmpC873D207335D245293F8991C675338F3" />
+            <ComponentRef Id="cmpB9D685AE58FEB3A95799FCF678486AA2" />
+            <ComponentRef Id="cmpCDD2712BACA2F563C211394C896529E6" />
+            <ComponentRef Id="cmp9D7F010C477F91F9C8E5A69B121E79FC" />
+            <ComponentRef Id="cmp33D36F925AF050F0240EC68A377E73E9" />
+            <ComponentRef Id="cmp46F534D4A96EBCEC3A215413CD503C6F" />
+            <ComponentRef Id="cmpE83826CAE71515CD88AE3A3ED558DFCC" />
+            <ComponentRef Id="cmpFA6D9FD1AAA2046A7577475784CE8BCC" />
+            <ComponentRef Id="cmpD645C30459FCD3E6544F8CAF6388758A" />
+        </ComponentGroup>
+    </Fragment>
+</Wix>

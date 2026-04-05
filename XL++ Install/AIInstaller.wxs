@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+
+	<!-- ========================= -->
+	<!-- AI RUNTIME COMPONENT -->
+	<!-- ========================= -->
+	<Fragment>
+
+		<DirectoryRef Id="AIDIR">
+
+			<Component Id="cmp_ai_runtime_zip"
+					   Guid="{A13D8B72-2C2A-4F48-9F4A-1E2C45D90A11}">
+
+				<File Id="AIRuntimeZip"
+					  Source="..\AIProject\AI.zip"
+					  Name="AI.zip"
+					  KeyPath="yes"/>
+
+			</Component>
+
+		</DirectoryRef>
+
+	</Fragment>
+
+</Wix>

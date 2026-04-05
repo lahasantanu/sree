@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization Culture="en-us" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+	<String Id="Company">XLRater Consulting Services Pvt Ltd</String>
+
+	<String Id="ProductNameFolder">XL++</String>
+	<String Id="ProductName_x86">XL++ Install (32bit)</String>
+	<String Id="ProductName_x64">XL++ Install (64bit)</String>
+	<String Id="ProductName_ARM64">XL++ Install (ARM64)</String>
+
+	<String Id="Title">Excel Addin</String>
+	<String Id="Description">A Pathbreaking Data and Business process Automation product, built for Enterprise Data on Excel</String>
+	<String Id="Comments">Excel Supercharged!</String>
+	<String Id="Keywords">Excel Addin Installer .Net Platform</String>
+
+
+	<String Id="DowngradeErrorMessage">A newer version of of XL++ Application Already Installed</String>
+	
+	<String Id="Language">1033</String>
+	
+</WixLocalization>

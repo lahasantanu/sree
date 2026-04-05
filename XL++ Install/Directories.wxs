@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+
+	<!-- ================================================= -->
+	<!-- INSTALL DIRECTORIES -->
+	<!-- ================================================= -->
+
+	<Fragment>
+
+		<?if $(var.Platform)=x64?>
+
+		<Directory Id="TARGETDIR" Name="SourceDir">
+
+			<Directory Id="ProgramFiles64Folder">
+				<Directory Id="INSTALLFOLDER" Name="!(loc.ProductNameFolder)">
+					<Directory Id="ExamplesDir" Name="Examples"/>
+					<Directory Id="PythonEmbedDir" Name="python-embed"/>
+					<Directory Id="PythonScriptsDir" Name="python-scripts"/>
+				</Directory>
+			</Directory>
+
+			<Directory Id="ProgramsMenuFolder">
+				<Directory Id="XL___Folder" Name="!(loc.ProductNameFolder)"/>
+			</Directory>
+
+		</Directory>
+
+		<?elseif $(var.Platform)=ia64?>
+
+		<Directory Id="TARGETDIR" Name="SourceDir">
+
+			<Directory Id="ProgramFilesARM64Folder">
+				<Directory Id="INSTALLFOLDER" Name="!(loc.ProductNameFolder)">
+					<Directory Id="ExamplesDir" Name="Examples"/>
+					<Directory Id="PythonEmbedDir" Name="python-embed"/>
+					<Directory Id="PythonScriptsDir" Name="python-scripts"/>
+				</Directory>
+			</Directory>
+
+			<Directory Id="ProgramsMenuFolder">
+				<Directory Id="XL___Folder" Name="!(loc.ProductNameFolder)"/>
+			</Directory>
+
+		</Directory>
+
+		<?else?>
+
+		<Directory Id="TARGETDIR" Name="SourceDir">
+
+			<Directory Id="ProgramFilesFolder">
+				<Directory Id="INSTALLFOLDER" Name="!(loc.ProductNameFolder)">
+					<Directory Id="ExamplesDir" Name="Examples"/>
+					<Directory Id="PythonEmbedDir" Name="python-embed"/>
+					<Directory Id="PythonScriptsDir" Name="python-scripts"/>
+				</Directory>
+			</Directory>
+
+			<Directory Id="ProgramsMenuFolder">
+				<Directory Id="XL___Folder" Name="!(loc.ProductNameFolder)"/>
+			</Directory>
+
+		</Directory>
+
+		<?endif?>
+
+	</Fragment>
+
+
+	<!-- ================================================= -->
+	<!-- PROGRAMDATA FOLDER (AI Runtime / License etc) -->
+	<!-- ================================================= -->
+
+	<Fragment>
+
+		<DirectoryRef Id="TARGETDIR">
+			<Directory Id="ProgramDataFolder">
+				<Directory Id="XLPPDATA" Name="XL++">
+					<Directory Id="AIDIR" Name="AI"/>
+				</Directory>
+			</Directory>
+		</DirectoryRef>
+
+	</Fragment>
+
+
+	<!-- ================================================= -->
+	<!-- EXAMPLE FILES -->
+	<!-- ================================================= -->
+
+	<Fragment>
+
+		<DirectoryRef Id="ExamplesDir">
+
+			<Component Id="ExamplesComponent"
+					   Guid="{1806CDAE-D86E-48D6-B9DC-E789422F23BD}">
+
+				<File Id="Graph_Example"
+					  Name="XL++ GRAPH Example.xlsx"
+					  Source="..\XLRATER\examples\XL++ GRAPH Example.xlsx"
+					  KeyPath="yes"/>
+
+			</Component>
+
+		</DirectoryRef>
+
+	</Fragment>
+
+
+	<!-- ================================================= -->
+	<!-- CLEAN OLD ADDIN REGISTRY (VERY IMPORTANT) -->
+	<!-- ================================================= -->
+	<Fragment>
+
+		<Component Id="RemoveOldAddins"
+				   Guid="{3BBAF752-A25C-4AB3-BC68-FE882DA83E8B}"
+				   Directory="INSTALLFOLDER">
+
+			<!-- Remove old XLRater addin -->
+			<RemoveRegistryKey Id="RemoveXLRater"
+							   Root="HKCU"
+							   Key="Software\Microsoft\Office\Excel\Addins\XLRater"
+							   Action="removeOnInstall"/>
+
+			<!-- Remove incorrect XL++ Addin entry -->
+			<RemoveRegistryKey Id="RemoveXLPPAddin"
+							   Root="HKCU"
+							   Key="Software\Microsoft\Office\Excel\Addins\XL++ Addin"
+							   Action="removeOnInstall"/>
+
+				<RegistryValue Root="HKCU"
+							   Key="Software\XL++"
+							   Name="Cleanup"
+							   Type="integer"
+							   Value="1"
+							   KeyPath="yes"/>
+
+		</Component>
+
+	</Fragment>
+
+
+	<!-- ================================================= -->
+	<!-- EXCEL ADDIN REGISTRATION -->
+	<!-- ================================================= -->
+	<Fragment>
+
+		<Component Id="Registry_XL_Addin" Guid="{035C0D26-2752-4C7F-82BD-9D7DCD679A75}"  Directory="INSTALLFOLDER">
+
+			<RegistryKey Root="HKCU"
+						 Key="Software\Microsoft\Office\Excel\Addins\XLPlusPlus">
+
+				<RegistryValue Name="FriendlyName"
+							   Type="string"
+							   Value="XL++ Excel AI Platform"/>
+
+				<RegistryValue Name="Description"
+							   Type="string"
+							   Value="XL++ Analytics Platform in Excel"/>
+
+				<RegistryValue Name="LoadBehavior"
+							   Type="integer"
+							   Value="3"/>
+
+				<RegistryValue Name="Manifest"
+							   Type="string"
+							   Value="[INSTALLFOLDER]XLPlusplus.vsto|vstolocal"/>
+
+			</RegistryKey>
+
+		</Component>
+	</Fragment>
+
+</Wix>

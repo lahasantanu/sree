@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+    <Fragment>
+        <DirectoryRef Id="PythonScriptsDir" />
+    </Fragment>
+    <Fragment>
+        <ComponentGroup Id="PythonScriptsHarvest">
+            <Component Id="cmpC891D5CF1C7F6F671A940D4EE3BC6129" Directory="PythonScriptsDir" Guid="{69F61871-6E64-4084-AAA7-7B9D5BC8C144}">
+                <File Id="filC8658B398D2FCB1A477E1912BDC67697" KeyPath="yes" Source="$(var.ProjectDir)..\python-scripts\cleaning_runner.py" />
+            </Component>
+            <Component Id="cmpA6E4FA7BCA8C7E41104D13496775BE8D" Directory="PythonScriptsDir" Guid="{4D359FF2-A35F-43E4-B0CC-8217BF50F203}">
+                <File Id="fil6DA54887E3073FFBA98A51DBEA641A17" KeyPath="yes" Source="$(var.ProjectDir)..\python-scripts\data_profiler.py" />
+            </Component>
+        </ComponentGroup>
+    </Fragment>
+</Wix>

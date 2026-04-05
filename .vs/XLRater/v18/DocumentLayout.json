@@ -1,0 +1,695 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\forms\\duckdbqueryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\forms\\duckdbqueryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|c:\\users\\skuch\\documents\\github\\xl\u002B\u002B 29\\xlrater\\common\\checkexpiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:xlrater\\common\\checkexpiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|c:\\users\\skuch\\documents\\github\\xl\u002B\u002B 29\\xlratercore\\duckdb\\duckdbqueryexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\duckdb\\duckdbqueryexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\arrow\\exceltoarrowconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\arrow\\exceltoarrowconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\duckdb\\duckdbtableregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\duckdb\\duckdbtableregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\arrow\\arrowtableprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\arrow\\arrowtableprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\runtime\\duckdbruntime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\runtime\\duckdbruntime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\duckdb\\duckdbconnectionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\duckdb\\duckdbconnectionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\duckdb\\duckdbengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\duckdb\\duckdbengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\duckdbschemacompressor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\duckdbschemacompressor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\duckdbsqlvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\duckdbsqlvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlrater\\ml\\taskpanemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:xlrater\\ml\\taskpanemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\aisqlorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\aisqlorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\exceltabledetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\exceltabledetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlrater\\loaders\\duckdbpanehost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:xlrater\\loaders\\duckdbpanehost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlrater\\ribbonxlrater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:xlrater\\ribbonxlrater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlraterui\\panels\\duckdbquerypanel.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:xlraterui\\panels\\duckdbquerypanel.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\localairuntime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\localairuntime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\aisqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\aisqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\schemasqlrepair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\schemasqlrepair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\excelsqlhardener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\excelsqlhardener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\sqlpromptbuilderonline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\sqlpromptbuilderonline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\sqllearningstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\sqllearningstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\aiinsightsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\aiinsightsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\sqlexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\sqlexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\insightmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\insightmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\modeldownloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\modeldownloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\ai\\sqlautorepair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\ai\\sqlautorepair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercore\\runtime\\pythonruntimelocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{593EDE05-A4FA-45A4-9CE0-37CC317DE16D}|XLRaterCore\\XLRaterCore.csproj|solutionrelative:xlratercore\\runtime\\pythonruntimelocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DC0096F-CBB5-4F9A-8B08-A1D6ABB1290C}|ProductKey\\ProductKeyCustomAction.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\productkey\\customaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DC0096F-CBB5-4F9A-8B08-A1D6ABB1290C}|ProductKey\\ProductKeyCustomAction.csproj|solutionrelative:productkey\\customaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlraterui\\viewmodels\\deduplicatepanelvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:xlraterui\\viewmodels\\deduplicatepanelvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlraterui\\viewmodels\\deduplicatecolumnvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:xlraterui\\viewmodels\\deduplicatecolumnvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlraterui\\viewmodels\\recommendationitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:xlraterui\\viewmodels\\recommendationitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlraterui\\common\\duckdbresultadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:xlraterui\\common\\duckdbresultadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercontracts\\datefromats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|solutionrelative:xlratercontracts\\datefromats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlraterui\\common\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:xlraterui\\common\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercontracts\\models\\recommendation\\recommendationitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|solutionrelative:xlratercontracts\\models\\recommendation\\recommendationitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercontracts\\models\\recommendation\\recommendationinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|solutionrelative:xlratercontracts\\models\\recommendation\\recommendationinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercontracts\\models\\recommendation\\detectedissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|solutionrelative:xlratercontracts\\models\\recommendation\\detectedissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercontracts\\models\\recommendation\\dataissuetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|solutionrelative:xlratercontracts\\models\\recommendation\\dataissuetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercontracts\\models\\recommendation\\columnrecommendationinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|solutionrelative:xlratercontracts\\models\\recommendation\\columnrecommendationinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlratercontracts\\models\\recommendation\\strategyalternative.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35788E25-3FF8-443D-81CE-2CF4EED75323}|XLRaterContracts\\XLRaterContracts.csproj|solutionrelative:xlratercontracts\\models\\recommendation\\strategyalternative.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CheckExpiry.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\CheckExpiry.cs",
+              "RelativeDocumentMoniker": "XLRater\\Common\\CheckExpiry.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\CheckExpiry.cs",
+              "RelativeToolTip": "XLRater\\Common\\CheckExpiry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T04:53:34.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ArrowTableProvider.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\Arrow\\ArrowTableProvider.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\Arrow\\ArrowTableProvider.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\Arrow\\ArrowTableProvider.cs",
+              "RelativeToolTip": "XLRaterCore\\Arrow\\ArrowTableProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T22:39:13.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DuckDbTableRegistry.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\DuckDb\\DuckDbTableRegistry.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\DuckDb\\DuckDbTableRegistry.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\DuckDb\\DuckDbTableRegistry.cs",
+              "RelativeToolTip": "XLRaterCore\\DuckDb\\DuckDbTableRegistry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T20:57:30.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExcelToArrowConverter.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\Arrow\\ExcelToArrowConverter.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\Arrow\\ExcelToArrowConverter.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\Arrow\\ExcelToArrowConverter.cs",
+              "RelativeToolTip": "XLRaterCore\\Arrow\\ExcelToArrowConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:39:41.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DuckDbQueryExecutor.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\DuckDb\\DuckDbQueryExecutor.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\DuckDb\\DuckDbQueryExecutor.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\DuckDb\\DuckDbQueryExecutor.cs",
+              "RelativeToolTip": "XLRaterCore\\DuckDb\\DuckDbQueryExecutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:36:57.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DuckDbQueryForm.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\Forms\\DuckDbQueryForm.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\Forms\\DuckDbQueryForm.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\Forms\\DuckDbQueryForm.cs",
+              "RelativeToolTip": "XLRaterCore\\Forms\\DuckDbQueryForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T12:32:17.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DuckDbRuntime.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\Runtime\\DuckDbRuntime.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\Runtime\\DuckDbRuntime.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\Runtime\\DuckDbRuntime.cs",
+              "RelativeToolTip": "XLRaterCore\\Runtime\\DuckDbRuntime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:46:51.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DuckDbConnectionManager.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\DuckDb\\DuckDbConnectionManager.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\DuckDb\\DuckDbConnectionManager.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\DuckDb\\DuckDbConnectionManager.cs",
+              "RelativeToolTip": "XLRaterCore\\DuckDb\\DuckDbConnectionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T20:53:22.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DuckDbEngine.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\DuckDb\\DuckDbEngine.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\DuckDb\\DuckDbEngine.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\DuckDb\\DuckDbEngine.cs",
+              "RelativeToolTip": "XLRaterCore\\DuckDb\\DuckDbEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:35:42.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DuckDbSchemaCompressor.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\DuckDbSchemaCompressor.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\DuckDbSchemaCompressor.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\DuckDbSchemaCompressor.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\DuckDbSchemaCompressor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T16:42:44.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DuckDbSqlValidator.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\DuckDbSqlValidator.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\DuckDbSqlValidator.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\DuckDbSqlValidator.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\DuckDbSqlValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T16:42:40.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaskPaneManager.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ML\\TaskPaneManager.cs",
+              "RelativeDocumentMoniker": "XLRater\\ML\\TaskPaneManager.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ML\\TaskPaneManager.cs",
+              "RelativeToolTip": "XLRater\\ML\\TaskPaneManager.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAWwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:08:15.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DuckDbPaneHost.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Loaders\\DuckDbPaneHost.cs",
+              "RelativeDocumentMoniker": "XLRater\\Loaders\\DuckDbPaneHost.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Loaders\\DuckDbPaneHost.cs",
+              "RelativeToolTip": "XLRater\\Loaders\\DuckDbPaneHost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T12:25:15.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RibbonXLRater.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\RibbonXLRater.cs",
+              "RelativeDocumentMoniker": "XLRater\\RibbonXLRater.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\RibbonXLRater.cs",
+              "RelativeToolTip": "XLRater\\RibbonXLRater.cs",
+              "ViewState": "AgIAAKADAAAAAAAAAAAuwKcDAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T12:23:51.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AiSqlOrchestrator.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\AiSqlOrchestrator.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\AiSqlOrchestrator.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\AiSqlOrchestrator.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\AiSqlOrchestrator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T16:37:57.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ExcelTableDetector.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\ExcelTableDetector.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\ExcelTableDetector.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\ExcelTableDetector.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\ExcelTableDetector.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwBsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:36:28.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AiSqlService.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\AiSqlService.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\AiSqlService.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\AiSqlService.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\AiSqlService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T16:38:14.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LocalAiRuntime.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\LocalAiRuntime.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\LocalAiRuntime.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\LocalAiRuntime.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\LocalAiRuntime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T20:38:38.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DuckDbQueryPanel.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Panels\\DuckDbQueryPanel.xaml.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Panels\\DuckDbQueryPanel.xaml.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Panels\\DuckDbQueryPanel.xaml.cs",
+              "RelativeToolTip": "XLRaterUI\\Panels\\DuckDbQueryPanel.xaml.cs",
+              "ViewState": "AgIAAMIBAAAAAAAAAAAAAMwBAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:50:04.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SchemaSqlRepair.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\SchemaSqlRepair.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\SchemaSqlRepair.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\SchemaSqlRepair.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\SchemaSqlRepair.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAwJQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T08:05:48.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ExcelSqlHardener.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\ExcelSqlHardener.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\ExcelSqlHardener.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\ExcelSqlHardener.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\ExcelSqlHardener.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T10:46:04.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SqlPromptBuilderOnline.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\SqlPromptBuilderOnline.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\SqlPromptBuilderOnline.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\SqlPromptBuilderOnline.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\SqlPromptBuilderOnline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:25:59.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SqlLearningStore.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\SqlLearningStore.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\SqlLearningStore.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\SqlLearningStore.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\SqlLearningStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:08:37.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AIInsightsService.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\AIInsightsService.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\AIInsightsService.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\AIInsightsService.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\AIInsightsService.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAuwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:27:20.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SqlExample.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\SqlExample.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\SqlExample.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\SqlExample.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\SqlExample.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:53:46.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "InsightMode.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\InsightMode.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\InsightMode.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\InsightMode.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\InsightMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:25:26.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ModelDownloader.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\ModelDownloader.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\ModelDownloader.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\ModelDownloader.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\ModelDownloader.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T17:48:21.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SqlAutoRepair.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\SqlAutoRepair.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\AI\\SqlAutoRepair.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\AI\\SqlAutoRepair.cs",
+              "RelativeToolTip": "XLRaterCore\\AI\\SqlAutoRepair.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:26:09.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PythonRuntimeLocator.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\Runtime\\PythonRuntimeLocator.cs",
+              "RelativeDocumentMoniker": "XLRaterCore\\Runtime\\PythonRuntimeLocator.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterCore\\Runtime\\PythonRuntimeLocator.cs",
+              "RelativeToolTip": "XLRaterCore\\Runtime\\PythonRuntimeLocator.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T20:08:58.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CustomAction.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\ProductKey\\CustomAction.cs",
+              "RelativeDocumentMoniker": "ProductKey\\CustomAction.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\ProductKey\\CustomAction.cs",
+              "RelativeToolTip": "ProductKey\\CustomAction.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAmwJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T06:18:35.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DeduplicateColumnVM.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ViewModels\\DeduplicateColumnVM.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\ViewModels\\DeduplicateColumnVM.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ViewModels\\DeduplicateColumnVM.cs",
+              "RelativeToolTip": "XLRaterUI\\ViewModels\\DeduplicateColumnVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T07:17:34.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DeduplicatePanelVM.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ViewModels\\DeduplicatePanelVM.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\ViewModels\\DeduplicatePanelVM.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ViewModels\\DeduplicatePanelVM.cs",
+              "RelativeToolTip": "XLRaterUI\\ViewModels\\DeduplicatePanelVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T07:14:41.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RecommendationItemVM.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ViewModels\\RecommendationItemVM.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\ViewModels\\RecommendationItemVM.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ViewModels\\RecommendationItemVM.cs",
+              "RelativeToolTip": "XLRaterUI\\ViewModels\\RecommendationItemVM.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAswIwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T15:33:37.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DetectedIssue.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\DetectedIssue.cs",
+              "RelativeDocumentMoniker": "XLRaterContracts\\Models\\Recommendation\\DetectedIssue.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\DetectedIssue.cs",
+              "RelativeToolTip": "XLRaterContracts\\Models\\Recommendation\\DetectedIssue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:50:42.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RecommendationInput.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\RecommendationInput.cs",
+              "RelativeDocumentMoniker": "XLRaterContracts\\Models\\Recommendation\\RecommendationInput.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\RecommendationInput.cs",
+              "RelativeToolTip": "XLRaterContracts\\Models\\Recommendation\\RecommendationInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:50:43.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RecommendationItem.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\RecommendationItem.cs",
+              "RelativeDocumentMoniker": "XLRaterContracts\\Models\\Recommendation\\RecommendationItem.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\RecommendationItem.cs",
+              "RelativeToolTip": "XLRaterContracts\\Models\\Recommendation\\RecommendationItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:50:44.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DataIssueType.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\DataIssueType.cs",
+              "RelativeDocumentMoniker": "XLRaterContracts\\Models\\Recommendation\\DataIssueType.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\DataIssueType.cs",
+              "RelativeToolTip": "XLRaterContracts\\Models\\Recommendation\\DataIssueType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:50:41.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ColumnRecommendationInput.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\ColumnRecommendationInput.cs",
+              "RelativeDocumentMoniker": "XLRaterContracts\\Models\\Recommendation\\ColumnRecommendationInput.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\ColumnRecommendationInput.cs",
+              "RelativeToolTip": "XLRaterContracts\\Models\\Recommendation\\ColumnRecommendationInput.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:50:39.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "StrategyAlternative.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\StrategyAlternative.cs",
+              "RelativeDocumentMoniker": "XLRaterContracts\\Models\\Recommendation\\StrategyAlternative.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\Models\\Recommendation\\StrategyAlternative.cs",
+              "RelativeToolTip": "XLRaterContracts\\Models\\Recommendation\\StrategyAlternative.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA+wBUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:48:30.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DuckDbResultAdapter.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Common\\DuckDbResultAdapter.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Common\\DuckDbResultAdapter.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Common\\DuckDbResultAdapter.cs",
+              "RelativeToolTip": "XLRaterUI\\Common\\DuckDbResultAdapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:41:32.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DateFromats.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\DateFromats.cs",
+              "RelativeDocumentMoniker": "XLRaterContracts\\DateFromats.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterContracts\\DateFromats.cs",
+              "RelativeToolTip": "XLRaterContracts\\DateFromats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T04:25:24.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Common\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Common\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Common\\RelayCommand.cs",
+              "RelativeToolTip": "XLRaterUI\\Common\\RelayCommand.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAlwBcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T19:01:05.026Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

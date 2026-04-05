@@ -1,0 +1,13 @@
+<Window x:Class="XLRaterUI.Refresh"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:XLRaterUI"
+             mc:Ignorable="d" 
+             MaxHeight="100" MaxWidth="500" MinHeight="100" MinWidth="500" WindowStartupLocation="CenterScreen" Background="Black" 
+             WindowStyle="None"  SizeToContent="WidthAndHeight">
+    <Grid>
+        <TextBlock Name="RefreshTextBlock" Text="Please don't Click...&#x0d;&#x0a;It will stop Excel from refreshing"  FontSize="24"  Background="{DynamicResource B_Color_04}"></TextBlock>
+    </Grid>
+</Window>

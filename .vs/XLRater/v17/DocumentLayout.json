@@ -1,0 +1,1204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|c:\\users\\skuch\\documents\\github\\xl\u002B\u002B 29\\xlrater\\dashboard\\refreshdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:xlrater\\dashboard\\refreshdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlrater\\common\\datatableextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:xlrater\\common\\datatableextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Import\\Connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Import\\Connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\RibbonXLRater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\RibbonXLRater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlraterui\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:xlraterui\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlraterui\\chart.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:xlraterui\\chart.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\App.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\App.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\santa\\AppData\\Local\\Temp\\.vsdbgsrc\\6b8cf441a7522d541d168bbc1e77711ef3131635b57934691775c5b2951ea0f6\\AppDomain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\ListBoxCheckBoxDetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Dashboard\\ListBoxCheckBoxDetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Dashboard\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\DashboardConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Dashboard\\DashboardConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Dashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Dashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\DashboardConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Configs\\DashboardConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlraterui\\refreshform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:xlraterui\\refreshform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlraterui\\refresh.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:xlraterui\\refresh.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlraterui\\slicer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:xlraterui\\slicer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\SlicerForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\SlicerForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\SlicerTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Configs\\SlicerTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\xlrater\\ribbonxlrater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:xlrater\\ribbonxlrater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Slicer.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Slicer.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\SlicerTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Dashboard\\SlicerTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Import.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Import.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Sftp\\Upload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Sftp\\Upload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ChartForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\ChartForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Import.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Import.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\ExcelMethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Common\\ExcelMethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\CheckExpiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Common\\CheckExpiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ThisAddIn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\ThisAddIn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ImportForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\ImportForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Task\\TaskRunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Task\\TaskRunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Sftp\\SftpConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Sftp\\SftpConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Sftp\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Sftp\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\ReloadConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Configs\\ReloadConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\ReloadConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Dashboard\\ReloadConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\AesOperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Lock\\AesOperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ChartCustom.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\ChartCustom.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\QueryBuilderForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\QueryBuilderForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\SftpConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Configs\\SftpConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\SftpForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\SftpForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\ListBoxCheckBoxDetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Configs\\ListBoxCheckBoxDetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\LockSheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Lock\\LockSheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Lock\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\GlobalConstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Common\\GlobalConstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Dashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Dashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\QueryBuilder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\QueryBuilder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Process\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Process\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ConfigureJoin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\ConfigureJoin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Process.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Process.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Powerpoint.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Powerpoint.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\DataSheets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Lock\\DataSheets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\SharePoint\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\SharePoint\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Export\\ExportData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Export\\ExportData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Task\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Task\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Process\\DataSheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Process\\DataSheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ExcelTemplate\\InsertConfigTemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\ExcelTemplate\\InsertConfigTemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Import\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Import\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Chart\\ChartConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Chart\\ChartConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ChartCustom\\ChartModule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\ChartCustom\\ChartModule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Export\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Export\\ExcelConfigToJson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Sftp.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Sftp.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Task.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Task.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ConfigureJoinForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\ConfigureJoinForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\QueryBuilder.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\QueryBuilder.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Task\\Scheduler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\Task\\Scheduler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\SharePoint.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\SharePoint.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\DatabaseImport.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\DatabaseImport.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\DatabaseImportForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\DatabaseImportForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Editer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Editer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Credential.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Credential.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ExcelVba\\Macro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13E264-9FCB-48CB-A279-7E9E7072756A}|XLRater\\XLRater.csproj|solutionrelative:XLRater\\ExcelVba\\Macro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Refresh.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Refresh.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ProcessForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\ProcessForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\RangeSelector.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\RangeSelector.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\LockUnlock.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\LockUnlock.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Export.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A72633A9-F7BC-4F28-8E0E-5A305044BDBB}|XLRaterUI\\XLRaterUI.csproj|solutionrelative:XLRaterUI\\Export.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RefreshDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\RefreshDashboard.cs",
+              "RelativeDocumentMoniker": "XLRater\\Dashboard\\RefreshDashboard.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\RefreshDashboard.cs",
+              "RelativeToolTip": "XLRater\\Dashboard\\RefreshDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:00.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DashboardConfig.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\DashboardConfig.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Configs\\DashboardConfig.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\DashboardConfig.cs",
+              "RelativeToolTip": "XLRaterUI\\Configs\\DashboardConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:00.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RibbonXLRater.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\RibbonXLRater.cs",
+              "RelativeDocumentMoniker": "XLRater\\RibbonXLRater.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\RibbonXLRater.cs",
+              "RelativeToolTip": "XLRater\\RibbonXLRater.cs",
+              "ViewState": "AgIAAKABAAAAAAAAAAASwLYBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:00.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RibbonXLRater.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\RibbonXLRater.cs",
+              "RelativeDocumentMoniker": "XLRater\\RibbonXLRater.cs",
+              "ToolTip": "C:\\Users\\santa\\source\\repos\\XLRater\\XLRater\\RibbonXLRater.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\santa\\source\\repos\\XLRater\\XLRater\\RibbonXLRater.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Slicer.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Slicer.xaml.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Slicer.xaml.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Slicer.xaml.cs",
+              "RelativeToolTip": "XLRaterUI\\Slicer.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Slicer.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Slicer.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Slicer.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Slicer.xaml",
+              "RelativeToolTip": "XLRaterUI\\Slicer.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:02.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SlicerTable.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\SlicerTable.cs",
+              "RelativeDocumentMoniker": "XLRater\\Dashboard\\SlicerTable.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\SlicerTable.cs",
+              "RelativeToolTip": "XLRater\\Dashboard\\SlicerTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DashboardConfig.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\DashboardConfig.cs",
+              "RelativeDocumentMoniker": "XLRater\\Dashboard\\DashboardConfig.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\DashboardConfig.cs",
+              "RelativeToolTip": "XLRater\\Dashboard\\DashboardConfig.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Import.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Import.xaml.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Import.xaml.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Import.xaml.cs",
+              "RelativeToolTip": "XLRaterUI\\Import.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Upload.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Sftp\\Upload.cs",
+              "RelativeDocumentMoniker": "XLRater\\Sftp\\Upload.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Sftp\\Upload.cs",
+              "RelativeToolTip": "XLRater\\Sftp\\Upload.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Import\\Connection.cs",
+              "RelativeDocumentMoniker": "XLRater\\Import\\Connection.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Import\\Connection.cs",
+              "RelativeToolTip": "XLRater\\Import\\Connection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataTableExtension.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\DataTableExtension.cs",
+              "RelativeDocumentMoniker": "XLRater\\Common\\DataTableExtension.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\DataTableExtension.cs",
+              "RelativeToolTip": "XLRater\\Common\\DataTableExtension.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAUwIEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T17:47:06.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Dashboard.xaml.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Dashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Dashboard.xaml.cs",
+              "RelativeToolTip": "XLRaterUI\\Dashboard.xaml.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAewHcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\DashboardForm.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\DashboardForm.cs",
+              "RelativeToolTip": "XLRaterUI\\DashboardForm.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:30:44.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDomain.cs",
+              "DocumentMoniker": "C:\\Users\\santa\\AppData\\Local\\Temp\\.vsdbgsrc\\6b8cf441a7522d541d168bbc1e77711ef3131635b57934691775c5b2951ea0f6\\AppDomain.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\santa\\AppData\\Local\\Temp\\.vsdbgsrc\\6b8cf441a7522d541d168bbc1e77711ef3131635b57934691775c5b2951ea0f6\\AppDomain.cs",
+              "ToolTip": "C:\\Users\\santa\\AppData\\Local\\Temp\\.vsdbgsrc\\6b8cf441a7522d541d168bbc1e77711ef3131635b57934691775c5b2951ea0f6\\AppDomain.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\..\\santa\\AppData\\Local\\Temp\\.vsdbgsrc\\6b8cf441a7522d541d168bbc1e77711ef3131635b57934691775c5b2951ea0f6\\AppDomain.cs [Read Only]",
+              "ViewState": "AgIAAOsKAAAAAAAAAAASwAELAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:31:28.162Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ChartForm.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ChartForm.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\ChartForm.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ChartForm.cs",
+              "RelativeToolTip": "XLRaterUI\\ChartForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Import.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Import.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Import.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Import.xaml",
+              "RelativeToolTip": "XLRaterUI\\Import.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:02.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Chart.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Chart.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Chart.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Chart.xaml",
+              "RelativeToolTip": "XLRaterUI\\Chart.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:02.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ExcelMethods.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\ExcelMethods.cs",
+              "RelativeDocumentMoniker": "XLRater\\Common\\ExcelMethods.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\ExcelMethods.cs",
+              "RelativeToolTip": "XLRater\\Common\\ExcelMethods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExcelConfigToJson.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\ExcelConfigToJson.cs",
+              "RelativeDocumentMoniker": "XLRater\\Dashboard\\ExcelConfigToJson.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\ExcelConfigToJson.cs",
+              "RelativeToolTip": "XLRater\\Dashboard\\ExcelConfigToJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\App.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\App.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\App.xaml",
+              "RelativeToolTip": "XLRaterUI\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:03.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ExcelConfigToJson.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Export\\ExcelConfigToJson.cs",
+              "RelativeDocumentMoniker": "XLRater\\Export\\ExcelConfigToJson.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Export\\ExcelConfigToJson.cs",
+              "RelativeToolTip": "XLRater\\Export\\ExcelConfigToJson.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA4wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Sftp.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Sftp.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Sftp.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Sftp.xaml",
+              "RelativeToolTip": "XLRaterUI\\Sftp.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Task.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Task.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Task.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Task.xaml",
+              "RelativeToolTip": "XLRaterUI\\Task.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ConfigureJoinForm.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ConfigureJoinForm.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\ConfigureJoinForm.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ConfigureJoinForm.cs",
+              "RelativeToolTip": "XLRaterUI\\ConfigureJoinForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:03.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "QueryBuilder.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\QueryBuilder.xaml.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\QueryBuilder.xaml.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\QueryBuilder.xaml.cs",
+              "RelativeToolTip": "XLRaterUI\\QueryBuilder.xaml.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAAAL8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:03.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ListBoxCheckBoxDetail.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\ListBoxCheckBoxDetail.cs",
+              "RelativeDocumentMoniker": "XLRater\\Dashboard\\ListBoxCheckBoxDetail.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\ListBoxCheckBoxDetail.cs",
+              "RelativeToolTip": "XLRater\\Dashboard\\ListBoxCheckBoxDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SlicerTable.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\SlicerTable.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Configs\\SlicerTable.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\SlicerTable.cs",
+              "RelativeToolTip": "XLRaterUI\\Configs\\SlicerTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:00.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Refresh.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Refresh.xaml.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Refresh.xaml.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Refresh.xaml.cs",
+              "RelativeToolTip": "XLRaterUI\\Refresh.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:28:45.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RefreshForm.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\RefreshForm.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\RefreshForm.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\RefreshForm.cs",
+              "RelativeToolTip": "XLRaterUI\\RefreshForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:28:27.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CheckExpiry.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\CheckExpiry.cs",
+              "RelativeDocumentMoniker": "XLRater\\Common\\CheckExpiry.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\CheckExpiry.cs",
+              "RelativeToolTip": "XLRater\\Common\\CheckExpiry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SlicerForm.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\SlicerForm.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\SlicerForm.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\SlicerForm.cs",
+              "RelativeToolTip": "XLRaterUI\\SlicerForm.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAADgv38AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:00.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ThisAddIn.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ThisAddIn.cs",
+              "RelativeDocumentMoniker": "XLRater\\ThisAddIn.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ThisAddIn.cs",
+              "RelativeToolTip": "XLRater\\ThisAddIn.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ImportForm.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ImportForm.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\ImportForm.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ImportForm.cs",
+              "RelativeToolTip": "XLRaterUI\\ImportForm.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAqwLgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TaskRunner.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Task\\TaskRunner.cs",
+              "RelativeDocumentMoniker": "XLRater\\Task\\TaskRunner.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Task\\TaskRunner.cs",
+              "RelativeToolTip": "XLRater\\Task\\TaskRunner.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAQwHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SftpConfig.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Sftp\\SftpConfig.cs",
+              "RelativeDocumentMoniker": "XLRater\\Sftp\\SftpConfig.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Sftp\\SftpConfig.cs",
+              "RelativeToolTip": "XLRater\\Sftp\\SftpConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ExcelConfigToJson.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Sftp\\ExcelConfigToJson.cs",
+              "RelativeDocumentMoniker": "XLRater\\Sftp\\ExcelConfigToJson.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Sftp\\ExcelConfigToJson.cs",
+              "RelativeToolTip": "XLRater\\Sftp\\ExcelConfigToJson.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ReloadConfig.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\ReloadConfig.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Configs\\ReloadConfig.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\ReloadConfig.cs",
+              "RelativeToolTip": "XLRaterUI\\Configs\\ReloadConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ReloadConfig.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\ReloadConfig.cs",
+              "RelativeDocumentMoniker": "XLRater\\Dashboard\\ReloadConfig.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Dashboard\\ReloadConfig.cs",
+              "RelativeToolTip": "XLRater\\Dashboard\\ReloadConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AesOperation.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\AesOperation.cs",
+              "RelativeDocumentMoniker": "XLRater\\Lock\\AesOperation.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\AesOperation.cs",
+              "RelativeToolTip": "XLRater\\Lock\\AesOperation.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ChartCustom.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ChartCustom.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\ChartCustom.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ChartCustom.xaml",
+              "RelativeToolTip": "XLRaterUI\\ChartCustom.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:02.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "QueryBuilderForm.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\QueryBuilderForm.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\QueryBuilderForm.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\QueryBuilderForm.cs",
+              "RelativeToolTip": "XLRaterUI\\QueryBuilderForm.cs",
+              "ViewState": "AgIAAAABAAAAAAAAAAAAABABAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SftpConfig.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\SftpConfig.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Configs\\SftpConfig.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\SftpConfig.cs",
+              "RelativeToolTip": "XLRaterUI\\Configs\\SftpConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SftpForm.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\SftpForm.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\SftpForm.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\SftpForm.cs",
+              "RelativeToolTip": "XLRaterUI\\SftpForm.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ListBoxCheckBoxDetail.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\ListBoxCheckBoxDetail.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\Configs\\ListBoxCheckBoxDetail.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Configs\\ListBoxCheckBoxDetail.cs",
+              "RelativeToolTip": "XLRaterUI\\Configs\\ListBoxCheckBoxDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LockSheet.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\LockSheet.cs",
+              "RelativeDocumentMoniker": "XLRater\\Lock\\LockSheet.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\LockSheet.cs",
+              "RelativeToolTip": "XLRater\\Lock\\LockSheet.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAgwCUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ExcelConfigToJson.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\ExcelConfigToJson.cs",
+              "RelativeDocumentMoniker": "XLRater\\Lock\\ExcelConfigToJson.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\ExcelConfigToJson.cs",
+              "RelativeToolTip": "XLRater\\Lock\\ExcelConfigToJson.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAhwCUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "GlobalConstants.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\GlobalConstants.cs",
+              "RelativeDocumentMoniker": "XLRater\\Common\\GlobalConstants.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Common\\GlobalConstants.cs",
+              "RelativeToolTip": "XLRater\\Common\\GlobalConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Dashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Dashboard.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Dashboard.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Dashboard.xaml",
+              "RelativeToolTip": "XLRaterUI\\Dashboard.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:02.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "QueryBuilder.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\QueryBuilder.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\QueryBuilder.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\QueryBuilder.xaml",
+              "RelativeToolTip": "XLRaterUI\\QueryBuilder.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:02.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ExcelConfigToJson.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Process\\ExcelConfigToJson.cs",
+              "RelativeDocumentMoniker": "XLRater\\Process\\ExcelConfigToJson.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Process\\ExcelConfigToJson.cs",
+              "RelativeToolTip": "XLRater\\Process\\ExcelConfigToJson.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwB8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ConfigureJoin.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ConfigureJoin.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\ConfigureJoin.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ConfigureJoin.xaml",
+              "RelativeToolTip": "XLRaterUI\\ConfigureJoin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:02.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Process.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Process.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Process.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Process.xaml",
+              "RelativeToolTip": "XLRaterUI\\Process.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:02.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Powerpoint.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Powerpoint.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Powerpoint.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Powerpoint.xaml",
+              "RelativeToolTip": "XLRaterUI\\Powerpoint.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:02.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DataSheets.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\DataSheets.cs",
+              "RelativeDocumentMoniker": "XLRater\\Lock\\DataSheets.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Lock\\DataSheets.cs",
+              "RelativeToolTip": "XLRater\\Lock\\DataSheets.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwCQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ExcelConfigToJson.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\SharePoint\\ExcelConfigToJson.cs",
+              "RelativeDocumentMoniker": "XLRater\\SharePoint\\ExcelConfigToJson.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\SharePoint\\ExcelConfigToJson.cs",
+              "RelativeToolTip": "XLRater\\SharePoint\\ExcelConfigToJson.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ExportData.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Export\\ExportData.cs",
+              "RelativeDocumentMoniker": "XLRater\\Export\\ExportData.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Export\\ExportData.cs",
+              "RelativeToolTip": "XLRater\\Export\\ExportData.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwFIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ExcelConfigToJson.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Task\\ExcelConfigToJson.cs",
+              "RelativeDocumentMoniker": "XLRater\\Task\\ExcelConfigToJson.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Task\\ExcelConfigToJson.cs",
+              "RelativeToolTip": "XLRater\\Task\\ExcelConfigToJson.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwB0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "DataSheet.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Process\\DataSheet.cs",
+              "RelativeDocumentMoniker": "XLRater\\Process\\DataSheet.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Process\\DataSheet.cs",
+              "RelativeToolTip": "XLRater\\Process\\DataSheet.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwDMAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "InsertConfigTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ExcelTemplate\\InsertConfigTemplate.cs",
+              "RelativeDocumentMoniker": "XLRater\\ExcelTemplate\\InsertConfigTemplate.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ExcelTemplate\\InsertConfigTemplate.cs",
+              "RelativeToolTip": "XLRater\\ExcelTemplate\\InsertConfigTemplate.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAYwGMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ExcelConfigToJson.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Import\\ExcelConfigToJson.cs",
+              "RelativeDocumentMoniker": "XLRater\\Import\\ExcelConfigToJson.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Import\\ExcelConfigToJson.cs",
+              "RelativeToolTip": "XLRater\\Import\\ExcelConfigToJson.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ChartConfigToJson.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Chart\\ChartConfigToJson.cs",
+              "RelativeDocumentMoniker": "XLRater\\Chart\\ChartConfigToJson.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Chart\\ChartConfigToJson.cs",
+              "RelativeToolTip": "XLRater\\Chart\\ChartConfigToJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ChartModule.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ChartCustom\\ChartModule.cs",
+              "RelativeDocumentMoniker": "XLRater\\ChartCustom\\ChartModule.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ChartCustom\\ChartModule.cs",
+              "RelativeToolTip": "XLRater\\ChartCustom\\ChartModule.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Scheduler.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Task\\Scheduler.cs",
+              "RelativeDocumentMoniker": "XLRater\\Task\\Scheduler.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\Task\\Scheduler.cs",
+              "RelativeToolTip": "XLRater\\Task\\Scheduler.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAAAKcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:03.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "SharePoint.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\SharePoint.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\SharePoint.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\SharePoint.xaml",
+              "RelativeToolTip": "XLRaterUI\\SharePoint.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:03.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "DatabaseImport.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\DatabaseImport.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\DatabaseImport.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\DatabaseImport.xaml",
+              "RelativeToolTip": "XLRaterUI\\DatabaseImport.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:03.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "DatabaseImportForm.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\DatabaseImportForm.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\DatabaseImportForm.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\DatabaseImportForm.cs",
+              "RelativeToolTip": "XLRaterUI\\DatabaseImportForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:03.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Editer.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Editer.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Editer.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Editer.xaml",
+              "RelativeToolTip": "XLRaterUI\\Editer.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:03.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Credential.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Credential.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Credential.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Credential.xaml",
+              "RelativeToolTip": "XLRaterUI\\Credential.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:03.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Macro.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ExcelVba\\Macro.cs",
+              "RelativeDocumentMoniker": "XLRater\\ExcelVba\\Macro.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRater\\ExcelVba\\Macro.cs",
+              "RelativeToolTip": "XLRater\\ExcelVba\\Macro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:03.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Refresh.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Refresh.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Refresh.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Refresh.xaml",
+              "RelativeToolTip": "XLRaterUI\\Refresh.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:03.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ProcessForm.cs",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ProcessForm.cs",
+              "RelativeDocumentMoniker": "XLRaterUI\\ProcessForm.cs",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\ProcessForm.cs",
+              "RelativeToolTip": "XLRaterUI\\ProcessForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:03.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "RangeSelector.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\RangeSelector.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\RangeSelector.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\RangeSelector.xaml",
+              "RelativeToolTip": "XLRaterUI\\RangeSelector.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:03.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "LockUnlock.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\LockUnlock.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\LockUnlock.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\LockUnlock.xaml",
+              "RelativeToolTip": "XLRaterUI\\LockUnlock.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:03.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Export.xaml",
+              "DocumentMoniker": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Export.xaml",
+              "RelativeDocumentMoniker": "XLRaterUI\\Export.xaml",
+              "ToolTip": "C:\\Users\\skuch\\Documents\\GitHub\\XL\u002B\u002B 29\\XLRaterUI\\Export.xaml",
+              "RelativeToolTip": "XLRaterUI\\Export.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T17:44:03.033Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+
+	<Fragment>
+
+		<ComponentGroup Id="ProductComponents">
+			<ComponentRef Id="ExamplesShortcutComponent"/>
+		</ComponentGroup>
+
+		<DirectoryRef Id="XL___Folder">
+
+			<!-- Examples Shortcut -->
+			<Component Id="ExamplesShortcutComponent"
+					   Guid="{A1B2C3D4-E5F6-7890-ABCD-1234567890EF}"
+					   Win64="yes">
+
+				<CreateFolder/>
+
+				<Shortcut Id="ExamplesShortcut"
+						  Name="XL++ Examples"
+						  Target="[INSTALLFOLDER]Examples"
+						  WorkingDirectory="INSTALLFOLDER"
+						  Icon="XL.ico"
+						  Advertise="no"/>
+
+				<RegistryValue Root="HKLM"
+							   Key="Software\XL++"
+							   Name="ExamplesShortcut"
+							   Type="string"
+							   Value="Installed"
+							   KeyPath="yes"/>
+
+			</Component>
+
+		</DirectoryRef>
+
+	</Fragment>
+
+</Wix>

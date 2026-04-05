@@ -1,0 +1,186 @@
+<Window x:Class="XLRaterUI.SharePoint"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:XLRaterUI"
+             mc:Ignorable="d" 
+             Title="Upload to SharePoint"  Height="600" Width="960" MaxHeight="780" MaxWidth="1200" Background="{DynamicResource B_Color_05}">
+    <Grid Margin="10" Background="{DynamicResource B_Color_05}">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid
+            Grid.Row="1"
+            Grid.Column="0"
+            Grid.RowSpan="4"
+            Grid.ColumnSpan="7"
+            Margin ="5"
+            Background="{DynamicResource B_Color_04}">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+            </Grid.RowDefinitions>
+            <Label
+                Grid.Row="0"
+                Grid.Column="0"
+                Grid.ColumnSpan="7"
+                Background="{DynamicResource B_Color_02}"
+                Content="Source"
+                FontWeight="Medium"
+                Foreground="{DynamicResource F_Color_04}"/>
+            <Label
+                Grid.Row="2"
+                Grid.Column="0"
+                Grid.ColumnSpan="2"
+                Content="FilePath of the file to be uploaded  "
+                HorizontalAlignment="Right"
+                VerticalAlignment="Bottom"
+                FontWeight="Medium"
+                Foreground="{DynamicResource F_Color_02}"/>
+            <TextBox
+                x:Name="TextBoxFilePath"
+                Grid.Row="2"
+                Grid.Column="2"
+                Grid.ColumnSpan="4"/>
+            <Button
+                x:Name="ButtonBrowse"
+                Grid.Row="2"
+                Grid.Column="6"
+                Content="Browse"
+                Margin="0,0,10,0"
+                FontWeight="Medium"
+                Style="{StaticResource RoundedCornerButtonStyle}"/>
+        </Grid>
+
+        <Grid
+            Grid.Row="7"
+            Grid.Column="0"
+            Grid.RowSpan="6"
+            Grid.ColumnSpan="7"
+            Margin ="5"
+            Background="{DynamicResource B_Color_04}">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+            </Grid.RowDefinitions>
+            <Label
+                Grid.Row="0"
+                Grid.Column="0"
+                Grid.ColumnSpan="7"
+                Background="{DynamicResource B_Color_02}"
+                Content="Destination"
+                FontWeight="Medium"
+                Foreground="{DynamicResource F_Color_04}"/>
+            <Label
+                Grid.Row="2"
+                Grid.Column="0"
+                Content="SharePoint URL"
+                HorizontalAlignment="Right"
+                FontWeight="Medium"
+                Foreground="{DynamicResource F_Color_02}"/>
+            <TextBox
+                x:Name="TextBoxSharePointUrl"
+                Grid.Row="2"
+                Grid.Column="1"
+                Grid.ColumnSpan="5"/>
+            <Label
+                Grid.Row="4"
+                Grid.Column="0"
+                Content="Library Path"
+                HorizontalAlignment="Right"
+                FontWeight="Medium"
+                Foreground="{DynamicResource F_Color_02}"/>
+            <TextBox
+                x:Name="TextBoxLibraryPath"
+                Grid.Row="4"
+                Grid.Column="1"
+                Grid.ColumnSpan="5"/>
+        </Grid>
+        <TextBlock
+            x:Name="TextBlockError"
+            Grid.Row="17"
+            Grid.Column="0"
+            Grid.RowSpan="3"
+            Grid.ColumnSpan="5"
+            TextWrapping="Wrap"
+            Margin="0,5,5,0"
+            Background="{StaticResource ErrorBlockBackgroundColor}"/>
+        <Button 
+            x:Name="ButtonUpdate"
+            Grid.Row="18"
+            Grid.Column="6"
+            Content="Update"
+            FontWeight="Medium"
+            Margin="2" 
+            Style="{StaticResource RoundedCornerButtonStyle}"/>
+        <Button 
+            x:Name="ButtonPrev"
+            Grid.Row="19"
+            Grid.Column="5"
+            Content="Prev"
+            FontWeight="Medium"
+            Margin="2"
+            Style="{StaticResource RoundedCornerButtonStyle}"/>
+        <Button 
+            x:Name="ButtonNext"
+            Grid.Row="19"
+            Grid.Column="6"
+            Content="Next"
+            FontWeight="Medium"
+            Margin="2"
+            Style="{StaticResource RoundedCornerButtonStyle}"/>
+    </Grid>
+</Window>

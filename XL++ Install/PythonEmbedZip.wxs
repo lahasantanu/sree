@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi"
+     xmlns:util="http://schemas.microsoft.com/wix/UtilExtension">
+
+	<Fragment>
+		<DirectoryRef Id="INSTALLFOLDER">
+			<Directory Id="PythonEmbedDir" Name="python-embed">
+				<Component Id="CreatePythonEmbedDir"
+						   Guid="{F64EAB72-AB70-4B3D-9A38-1B0B87B72AA1}">
+					<CreateFolder />
+				</Component>
+			</Directory>
+
+			<Component Id="PythonEmbedZipComponent" Guid="*">
+				<File Id="PythonEmbedZipFile"
+					  Name="python-embed.zip"
+					  Source="$(var.ProjectDir)Payloads\python-embed.zip"
+					  KeyPath="yes"/>
+			</Component>
+		</DirectoryRef>
+	</Fragment>
+
+	<Fragment>
+		<Property Id="PythonExtractArgs"
+				  Value="[#PythonEmbedZipFile]|[INSTALLFOLDER]python-embed" />
+
+		<CustomAction Id="ExtractPython"
+					  BinaryKey="WixCA"
+					  DllEntry="CAZipExtract"
+					  Execute="deferred"
+					  Return="check"
+					  Impersonate="no"
+					  Property="PythonExtractArgs" />
+
+		<InstallExecuteSequence>
+			<Custom Action="ExtractPython" After="InstallFiles">
+				NOT Installed
+			</Custom>
+		</InstallExecuteSequence>
+	</Fragment>
+
+	<Fragment>
+		<ComponentGroup Id="PythonEmbedGroup">
+			<ComponentRef Id="PythonEmbedZipComponent"/>
+			<ComponentRef Id="CreatePythonEmbedDir"/>
+		</ComponentGroup>
+	</Fragment>
+
+</Wix>

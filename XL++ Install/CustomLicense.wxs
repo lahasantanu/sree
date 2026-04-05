@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+
+	<!-- ================================================= -->
+	<!-- PROPERTIES -->
+	<!-- ================================================= -->
+
+	<Fragment>
+
+		<Property Id="INSTALLDATE" Secure="yes"/>
+		<Property Id="FIRSTNAME" Secure="yes"/>
+		<Property Id="LASTNAME" Secure="yes"/>
+		<Property Id="EMAILID" Secure="yes"/>
+		<Property Id="EMPID" Secure="yes"/>
+		<Property Id="MACADDRESS" Secure="yes"/>
+		<Property Id="PRODUCTKEY" Secure="yes"/>
+
+		<Property Id="PRODUCTKEY_VALIDATION_SUCCESS" Value="0"/>
+
+	</Fragment>
+
+
+	<!-- ================================================= -->
+	<!-- INSTALL DATE -->
+	<!-- ================================================= -->
+
+	<Fragment>
+
+		<CustomAction Id="SetInstallDate"
+					  Property="INSTALLDATE"
+					  Value="[Date]"
+					  Execute="immediate"/>
+
+
+		<InstallUISequence>
+			<Custom Action="SetInstallDate"
+					Before="XLUserRegDialog">
+				NOT Installed
+			</Custom>
+		</InstallUISequence>
+
+	</Fragment>
+
+
+	<!-- ================================================= -->
+	<!-- UI IMAGES -->
+	<!-- ================================================= -->
+
+	<Fragment>
+
+		<Binary Id="WixUIBannerBmp"
+				SourceFile="$(var.ProjectDir)\Assets\Banner.bmp"/>
+
+		<Binary Id="WixUISideBarBmp"
+				SourceFile="$(var.ProjectDir)\Assets\SidePanel.bmp"/>
+
+	</Fragment>
+
+
+	<!-- ================================================= -->
+	<!-- UI + NAVIGATION -->
+	<!-- ================================================= -->
+
+	<Fragment>
+
+		<UI>
+
+			<UIRef Id="WixUI_Mondo"/>
+			<UIRef Id="WixUI_ErrorProgressText"/>
+
+			<DialogRef Id="XLUserRegDialog"/>
+
+			<!-- Welcome → Registration -->
+
+			<Publish Dialog="WelcomeDlg"
+					 Control="Next"
+					 Event="NewDialog"
+					 Value="XLUserRegDialog"
+					 Order="2">1</Publish>
+
+			<!-- Registration → Welcome -->
+
+			<Publish Dialog="XLUserRegDialog"
+					 Control="BackButton"
+					 Event="NewDialog"
+					 Value="WelcomeDlg">1</Publish>
+
+			<!-- Registration → License -->
+
+			<Publish Dialog="XLUserRegDialog"
+					 Control="NextButton"
+					 Event="NewDialog"
+					 Value="LicenseAgreementDlg">
+				PRODUCTKEY_VALIDATION_SUCCESS = "1"
+			</Publish>
+
+			<!-- License → Registration -->
+
+			<Publish Dialog="LicenseAgreementDlg"
+					 Control="Back"
+					 Event="NewDialog"
+					 Value="XLUserRegDialog">1</Publish>
+
+			<!-- License → SetupType -->
+
+			<Publish Dialog="LicenseAgreementDlg"
+					 Control="Next"
+					 Event="NewDialog"
+					 Value="SetupTypeDlg">
+				LicenseAccepted = "1"
+			</Publish>
+
+			<!-- SetupType → License -->
+
+			<Publish Dialog="SetupTypeDlg"
+					 Control="Back"
+					 Event="NewDialog"
+					 Value="LicenseAgreementDlg">1</Publish>
+
+		</UI>
+
+	</Fragment>
+
+
+	<!-- ================================================= -->
+	<!-- USER REGISTRATION DIALOG -->
+	<!-- ================================================= -->
+
+	<Fragment>
+
+		<UI>
+
+			<Dialog Id="XLUserRegDialog"
+					Width="493"
+					Height="312"
+					Title="XL++ User Registration">
+
+				<Control Id="BannerBitmap"
+						 Type="Bitmap"
+						 X="0"
+						 Y="0"
+						 Width="493"
+						 Height="58"
+						 Text="WixUIBannerBmp"/>
+
+				<Control Id="BannerDivider"
+						 Type="Line"
+						 X="0"
+						 Y="58"
+						 Width="493"
+						 Height="1"/>
+
+				<Control Id="SideBitmap"
+						 Type="Bitmap"
+						 X="0"
+						 Y="58"
+						 Width="164"
+						 Height="254"
+						 Text="WixUISideBarBmp"/>
+
+				<!-- FIRST NAME -->
+
+				<Control Id="FirstNameLabel"
+						 Type="Text"
+						 X="180"
+						 Y="80"
+						 Width="100"
+						 Height="15"
+						 Text="First Name:"/>
+
+				<Control Id="FirstNameEdit"
+						 Type="Edit"
+						 X="290"
+						 Y="78"
+						 Width="180"
+						 Height="18"
+						 Property="FIRSTNAME"/>
+
+				<!-- LAST NAME -->
+
+				<Control Id="LastNameLabel"
+						 Type="Text"
+						 X="180"
+						 Y="105"
+						 Width="100"
+						 Height="15"
+						 Text="Last Name:"/>
+
+				<Control Id="LastNameEdit"
+						 Type="Edit"
+						 X="290"
+						 Y="103"
+						 Width="180"
+						 Height="18"
+						 Property="LASTNAME"/>
+
+				<!-- EMAIL -->
+
+				<Control Id="EmailLabel"
+						 Type="Text"
+						 X="180"
+						 Y="130"
+						 Width="100"
+						 Height="15"
+						 Text="Email:"/>
+
+				<Control Id="EmailEdit"
+						 Type="Edit"
+						 X="290"
+						 Y="128"
+						 Width="180"
+						 Height="18"
+						 Property="EMAILID"/>
+			
+				<!-- EMPLOYEE ID -->
+
+				<Control Id="EmpIdLabel"
+						 Type="Text"
+						 X="180"
+						 Y="155"
+						 Width="100"
+						 Height="15"
+						 Text="Employee ID:"/>
+
+				<Control Id="EmpIdEdit"
+						 Type="Edit"
+						 X="290"
+						 Y="153"
+						 Width="180"
+						 Height="18"
+						 Property="EMPID"/>
+
+
+				<!-- PRODUCT KEY -->
+
+				<Control Id="ProductKeyLabel"
+						 Type="Text"
+						 X="180"
+						 Y="180"
+						 Width="100"
+						 Height="15"
+						 Text="Product Key:"/>
+
+				<Control Id="ProductKeyEdit"
+						 Type="Edit"
+						 X="290"
+						 Y="178"
+						 Width="180"
+						 Height="18"
+						 Property="PRODUCTKEY"/>
+
+
+				<!-- INSTALL DATE -->
+
+				<Control Id="InstallDateLabel"
+						 Type="Text"
+						 X="180"
+						 Y="205"
+						 Width="100"
+						 Height="15"
+						 Text="Install Date:"/>
+
+				<Control Id="InstallDateEdit"
+						 Type="Edit"
+						 X="290"
+						 Y="203"
+						 Width="180"
+						 Height="18"
+						 Property="INSTALLDATE"
+						 Disabled="yes"/>
+
+
+				<!-- MACHINE ID -->
+
+				<Control Id="MachineIdLabel"
+						 Type="Text"
+						 X="180"
+						 Y="230"
+						 Width="100"
+						 Height="15"
+						 Text="Machine ID:"/>
+
+				<Control Id="MachineIdText"
+						 Type="Edit"
+						 X="290"
+						 Y="228"
+						 Width="180"
+						 Height="18"
+						 Property="MACADDRESS"
+						 Disabled="yes"/>
+
+
+
+				<!-- NEXT -->
+				<Control Id="NextButton"
+							 Type="PushButton"
+							 X="350"
+							 Y="280"
+							 Width="56"
+							 Height="17"
+							 Default="yes"
+							 Text="Next">
+
+					<!-- Run validation -->
+					<Publish Event="DoAction"
+							 Value="VerifyProductKey"
+							 Order="1">1</Publish>
+
+					<!-- If validation failed -->
+					<Publish Event="SpawnDialog"
+							 Value="InvalidKeyDlg"
+							 Order="2">
+						PRODUCTKEY_VALIDATION_SUCCESS &lt;&gt; "1"
+					</Publish>
+
+
+
+				</Control>
+
+				<!-- BACK -->
+				<Control Id="BackButton"
+						 Type="PushButton"
+						 X="290"
+						 Y="280"
+						 Width="56"
+						 Height="17"
+						 Text="Back">
+
+
+
+				</Control>
+
+				<!-- CANCEL -->
+
+				<Control Id="CancelButton"
+						 Type="PushButton"
+						 X="410"
+						 Y="280"
+						 Width="56"
+						 Height="17"
+						 Cancel="yes"
+						 Text="Cancel">
+
+					<Publish Event="SpawnDialog"
+							 Value="CancelDlg">1</Publish>
+
+				</Control>
+
+			</Dialog>
+
+
+			<!-- INVALID KEY -->
+
+			<Dialog Id="InvalidKeyDlg"
+					Width="260"
+					Height="90"
+					Title="Invalid Product Key">
+
+				<Control Id="InvalidText"
+						 Type="Text"
+						 X="20"
+						 Y="20"
+						 Width="220"
+						 Height="30"
+						 Text="The product key entered is invalid."/>
+
+				<Control Id="OK"
+						 Type="PushButton"
+						 X="100"
+						 Y="60"
+						 Width="56"
+						 Height="17"
+						 Default="yes"
+						 Text="OK">
+
+					<Publish Event="EndDialog"
+							 Value="Return">1</Publish>
+
+				</Control>
+
+			</Dialog>
+
+		</UI>
+
+
+
+
+	</Fragment>
+
+
+	<!-- ================================================= -->
+	<!-- PRODUCT KEY VALIDATION -->
+	<!-- ================================================= -->
+
+	<Fragment>
+
+		<Binary Id="ProductKeyCA"
+				SourceFile="$(var.ProductKeyCustomAction.TargetDir)$(var.ProductKeyCustomAction.TargetName).CA.dll"/>
+
+		<CustomAction Id="VerifyProductKey"
+					  BinaryKey="ProductKeyCA"
+					  DllEntry="VerifyProductKey"
+					  Execute="immediate"
+					  Return="check"/>
+
+	</Fragment>
+
+</Wix>

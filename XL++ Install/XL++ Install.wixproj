@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" InitialTargets="EnsureWixToolsetInstalled" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Global constants -->
+  <PropertyGroup>
+    <DefineConstants> $(DefineConstants); SourceDir=$(MSBuildProjectDirectory)\ ;PythonEmbedDir=Payloads\python-embed\ </DefineConstants>
+  </PropertyGroup>
+  <!-- WiX Extensions -->
+  <ItemGroup>
+    <WixExtension Include="WixUIExtension">
+      <HintPath>WixUIExtension</HintPath>
+      <Name>WixUIExtension</Name>
+    </WixExtension>
+    <WixExtension Include="WixUtilExtension">
+      <HintPath>WixUtilExtension</HintPath>
+      <Name>WixUtilExtension</Name>
+    </WixExtension>
+    <WixExtension Include="WixBalExtension">
+      <HintPath>WixBalExtension</HintPath>
+      <Name>WixBalExtension</Name>
+    </WixExtension>
+  </ItemGroup>
+  <!-- Basic project configuration -->
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>3.10</ProductVersion>
+    <ProjectGuid>{23b4143c-bcd0-4177-8bac-95d4bdcf92eb}</ProjectGuid>
+    <SchemaVersion>2.0</SchemaVersion>
+    <OutputName>XL++SetUp</OutputName>
+    <OutputType>Package</OutputType>
+    <Cultures>;</Cultures>
+  </PropertyGroup>
+  <!-- x86 build -->
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <IntermediateOutputPath>obj\$(Configuration)\</IntermediateOutputPath>
+    <DefineConstants>Debug;AddinFiles=..\ExcelAddIn1\bin\$(Configuration)\</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <IntermediateOutputPath>obj\$(Configuration)\</IntermediateOutputPath>
+    <DefineConstants>Release;AddinFiles=..\ExcelAddIn1\bin\$(Configuration)\</DefineConstants>
+  </PropertyGroup>
+  <!-- x64 build -->
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x64' ">
+    <OutputPath>bin\$(Platform)\$(Configuration)\</OutputPath>
+    <IntermediateOutputPath>obj\$(Platform)\$(Configuration)\</IntermediateOutputPath>
+    <DefineConstants>Debug;AddinFiles=..\ExcelAddIn1\bin\$(Configuration)\</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x64' ">
+    <OutputPath>bin\$(Platform)\$(Configuration)\</OutputPath>
+    <IntermediateOutputPath>obj\$(Platform)\$(Configuration)\</IntermediateOutputPath>
+    <DefineConstants>Release;AddinFiles=..\ExcelAddIn1\bin\$(Configuration)\</DefineConstants>
+  </PropertyGroup>
+  <!-- ARM64 build -->
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|arm64' ">
+    <OutputPath>bin\$(Platform)\$(Configuration)\</OutputPath>
+    <IntermediateOutputPath>obj\$(Platform)\$(Configuration)\</IntermediateOutputPath>
+    <DefineConstants>Debug;AddinFiles=..\ExcelAddIn1\bin\$(Configuration)\</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|arm64' ">
+    <OutputPath>bin\$(Platform)\$(Configuration)\</OutputPath>
+    <IntermediateOutputPath>obj\$(Platform)\$(Configuration)\</IntermediateOutputPath>
+    <DefineConstants>Release;AddinFiles=..\ExcelAddIn1\bin\$(Configuration)\</DefineConstants>
+  </PropertyGroup>
+  <!-- WiX source files -->
+	<ItemGroup>
+		<Compile Include="AIInstaller.wxs" />
+		<Compile Include="ComponentsGenerated.wxs" />
+		<Compile Include="CustomLicense.wxs" />
+		<Compile Include="Directories.wxs" />
+		<Compile Include="Components.wxs" />
+		<Compile Include="Product.wxs" />
+		<Compile Include="PythonEmbedHarvest.wxs" />
+		<Compile Include="PythonScripts.wxs" />
+	</ItemGroup>
+  <!-- Localization -->
+  <ItemGroup>
+    <EmbeddedResource Include="Common.wxl" />
+  </ItemGroup>
+  <!-- Project references -->
+  <ItemGroup>
+    <ProjectReference Include="..\ProductKey\ProductKeyCustomAction.csproj">
+      <Name>ProductKeyCustomAction</Name>
+      <Project>{417DC161-DC2D-46B1-A486-5D2C95DDB51E}</Project>
+      <Private>True</Private>
+      <DoNotHarvest>True</DoNotHarvest>
+      <RefProjectOutputGroups>Binaries;Content;Satellites</RefProjectOutputGroups>
+      <RefTargetDir>INSTALLFOLDER</RefTargetDir>
+    </ProjectReference>
+    <ProjectReference Include="..\XLRater\XLRater.csproj">
+      <Name>XLRater</Name>
+      <Project>{EBB6B195-7C6A-4874-879D-D481A047F49E}</Project>
+      <Private>True</Private>
+      <DoNotHarvest>True</DoNotHarvest>
+      <RefProjectOutputGroups>Binaries;Content;Satellites</RefProjectOutputGroups>
+      <RefTargetDir>INSTALLFOLDER</RefTargetDir>
+    </ProjectReference>
+  </ItemGroup>
+  <!-- Assets -->
+  <ItemGroup>
+    <Content Include="Assets\Background.bmp" />
+    <Content Include="Assets\Banner.bmp" />
+    <Content Include="Assets\EULA.rtf" />
+    <Content Include="Assets\SidePanel.bmp" />
+    <Content Include="Assets\XL.ico" />
+    <Content Include="LicenseModel.cs" />
+    <Content Include="XL++ Install.wax" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Assets\" />
+  </ItemGroup>
+  <!-- WiX build -->
+  <Import Project="$(WixTargetsPath)" Condition=" '$(WixTargetsPath)' != '' " />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\WiX\v3.x\Wix.targets" Condition=" '$(WixTargetsPath)' == '' AND Exists('$(MSBuildExtensionsPath32)\Microsoft\WiX\v3.x\Wix.targets') " />
+  <!-- Ensure WiX -->
+  <Target Name="EnsureWixToolsetInstalled" Condition=" '$(WixTargetsImported)' != 'true' ">
+    <Error Text="WiX Toolset v3.11 is required. Download from https://wixtoolset.org/releases/v3.11/stable" />
+  </Target>
+  <!-- Build main add-in -->
+  <Target Name="BuildXLRater">
+    <MSBuild Projects="..\XLRater\XLRater.csproj" Properties="Configuration=$(Configuration);Platform=$(Platform)" />
+  </Target>
+  <!-- Before Build -->
+  <Target Name="BeforeBuild" DependsOnTargets="BuildXLRater">
+    <GetAssemblyIdentity AssemblyFiles="..\XLRater\bin\$(Platform)\$(Configuration)\XLPlusPlus.dll">
+      <Output TaskParameter="Assemblies" ItemName="AssemblyVersion" />
+    </GetAssemblyIdentity>
+    <PropertyGroup>
+      <DefineConstants> $(DefineConstants); BuildVersion=%(AssemblyVersion.Version); BasePath=..\XLRater\bin\$(Platform)\$(Configuration)\ </DefineConstants>
+    </PropertyGroup>
+    <!-- Harvest build output -->
+    <HeatDirectory OutputFile="ComponentsGenerated.wxs" DirectoryRefId="INSTALLFOLDER" ComponentGroupName="PublishedComponents" Directory="..\XLRater\bin\$(Platform)\$(Configuration)\" SuppressCom="true" SuppressFragments="true" SuppressRegistry="true" SuppressRootDirectory="true" AutoGenerateGuids="true" GenerateGuidsNow="false" RunAsSeparateProcess="$(RunWixToolsOutOfProc)" ToolPath="$(WixToolPath)" PreprocessorVariable="var.BasePath" />
+  </Target>
+  <!-- After Build -->
+  <Target Name="AfterBuild">
+    <GetAssemblyIdentity AssemblyFiles="..\XLRater\bin\$(Platform)\$(Configuration)\XLplusplus.dll">
+      <Output TaskParameter="Assemblies" ItemName="AssemblyVersion" />
+    </GetAssemblyIdentity>
+    <Exec Command="if not exist &quot;$(MSBuildProjectDirectory)\..\Installs&quot; mkdir &quot;$(MSBuildProjectDirectory)\..\Installs&quot;" />
+    <Exec Command="move /Y &quot;$(OutputPath)$(OutputName).msi&quot; &quot;$(MSBuildProjectDirectory)\..\Installs\$(OutputName).msi&quot;" />
+  </Target>
+</Project>

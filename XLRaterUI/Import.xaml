@@ -1,0 +1,275 @@
+<Window x:Class="XLRaterUI.Import"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+        xmlns:local="clr-namespace:XLRaterUI"
+        xmlns:configs="clr-namespace:XLRaterUI.Configs"
+        mc:Ignorable="d"
+        WindowStyle="SingleBorderWindow"
+        ResizeMode="NoResize"
+        Title="Import" Height="600" Width="960" MaxHeight="780" MaxWidth="1200" Background="{DynamicResource B_Color_05}">
+    <Grid Margin="10" Background="{DynamicResource B_Color_05}">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        
+        <Label Content="File Path"
+               Foreground="{DynamicResource F_Color_02}"
+               FontWeight="Medium"/>
+        <TextBox x:Name="TextBoxFilePath"
+                 Grid.Row="0"
+                 Grid.Column="1"
+                 Grid.ColumnSpan="5"/>
+        <Button x:Name="ButtonBrowse"
+                Grid.Row="0"
+                Grid.Column="6"
+                Content="Browse"
+                FontWeight="Medium"  
+                BorderThickness="0"
+                Style="{StaticResource RoundedCornerButtonStyle}"/>
+        
+        <Grid x:Name="GridExcel"
+              Grid.Row="2"
+              Grid.Column="0"
+              Grid.ColumnSpan="7">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <Label Grid.Column="0" 
+                   Content="Sheet Name"
+                   Foreground="{DynamicResource F_Color_02}"
+                   FontWeight="Medium"/>
+            <ComboBox x:Name="ComboBoxSheetName"
+                      Grid.Column="1"
+                      Grid.ColumnSpan="2"/>
+            <Label Grid.Column="4"
+                   Content="Range"
+                   Foreground="{DynamicResource F_Color_02}"
+                   FontWeight="Medium"/>
+            <TextBox x:Name="TextBoxRange"
+                     Grid.Column="5"/>
+        </Grid>
+
+        <Grid x:Name="GridText"
+              Grid.Row="2"
+              Grid.Column="0"
+              Grid.ColumnSpan="7">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <Label Grid.Column="0"
+                   Content="Delimiter"
+                   Foreground="{DynamicResource F_Color_02}"
+                   FontWeight="Medium"/>
+            <TextBox x:Name="TextBoxDelimiter"
+                     Grid.Column="1"/>
+            <CheckBox x:Name="CheckBoxImportAsText"
+                      Grid.Column="4"
+                      Content="Import as Text"
+                      Foreground="{DynamicResource F_Color_02}"
+                      FontWeight="Medium"/>
+        </Grid>
+
+        <Label Grid.Row="4"
+               Grid.Column="0"
+               Grid.ColumnSpan="2"
+               Content="Is column header present?"
+               Foreground="{DynamicResource F_Color_02}"
+               FontWeight="Medium"/>
+        <ComboBox x:Name="ComboBoxHasHeader"
+                  Grid.Row="4"
+                  Grid.Column="2">
+            <ComboBoxItem>Yes</ComboBoxItem>
+            <ComboBoxItem>No</ComboBoxItem>
+        </ComboBox>
+        <Label Grid.Row="4"
+               Grid.Column="4"
+               Content="Destination sheet"
+               Foreground="{DynamicResource F_Color_02}"
+               FontWeight="Medium"/>
+        <TextBox x:Name="TextBoxDestinationSheet"
+                 Grid.Row="4"
+                 Grid.Column="5"
+                 Grid.ColumnSpan="2"/>
+        
+        <Label Grid.Row="6"
+               Grid.Column="0"
+               Grid.ColumnSpan="3"
+               Content="Columns present in input file"
+               Foreground="{DynamicResource F_Color_02}"
+               FontWeight="Medium"/>
+        <ListView x:Name="ListViewAvailableColumn"
+                  Grid.Row="7"
+                  Grid.RowSpan="8"
+                  Grid.Column="0"
+                  Grid.ColumnSpan="3">
+            <ListView.ItemTemplate>
+                <DataTemplate DataType="configs:ColumnDetail">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="240"/>
+                            <ColumnDefinition Width="100"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0"
+                                   Text="{Binding ColumnName}"/>
+                        <TextBlock Grid.Column="1"
+                                   Text="{Binding DataType}"/>
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+        
+        <Button x:Name="ButtonSelectAll"
+                Grid.Row="8"
+                Grid.Column="3"
+                Content="Select All"
+                Width="100"
+                FontWeight="Medium"
+                BorderThickness="0"
+                Style="{StaticResource RoundedCornerButtonStyle}"/>
+        <Button x:Name="ButtonDelete"
+                Grid.Row="10"
+                Grid.Column="3"
+                Content="Delete"
+                Width="100"
+                FontWeight="Medium"            
+                BorderThickness="0"
+                Style="{StaticResource RoundedCornerButtonStyle}"/>
+        
+        <Label Grid.Row="6"
+               Grid.Column="4"
+               Grid.ColumnSpan="3"
+               Content="Columns to be imported"
+               Foreground="{DynamicResource F_Color_02}"
+               FontWeight="Medium"/>
+        <ListBox x:Name="ListBoxSelectedColumn"
+                 Grid.Row="7"
+                 Grid.RowSpan="4"
+                 Grid.Column="4"
+                 Grid.ColumnSpan="3"/>
+
+        <Grid x:Name="Grid2"
+              Grid.Row="11"
+              Grid.RowSpan="4"
+              Grid.Column="4"
+              Grid.ColumnSpan="3">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="1*"/>
+                <RowDefinition Height="3*"/>
+            </Grid.RowDefinitions>
+            <Label Grid.Row="0"
+                   Grid.Column="0"
+                   Content="Group By Column"
+                   Foreground="{DynamicResource F_Color_02}"
+                   FontWeight="Medium"/>
+            <ListBox x:Name="ListBoxGroupBy"
+                     Grid.Row="1"
+                     Grid.Column="0"
+                     AllowDrop="True"/>
+            <Label Grid.Row="0"
+                   Grid.Column="1"            
+                   Content="Unique key combination"
+                   Foreground="{DynamicResource F_Color_02}"
+                   FontWeight="Medium"/>
+            <TextBox x:Name="TextBoxUniqueKey"
+                     Grid.Row="1"
+                     Grid.Column="1"
+                     TextWrapping="Wrap"
+                     AcceptsReturn="True"
+                     Margin="5,0,0,0"/>
+        </Grid>
+
+        <Label Grid.Row="15"
+               Grid.Column="0"
+               Content="Condition"
+               Foreground="{DynamicResource F_Color_02}"
+               FontWeight="Medium"/>
+        <TextBox x:Name="TextBoxCondition"
+                 Grid.Row="16"
+                 Grid.RowSpan="2"
+                 Grid.Column="0"
+                 Grid.ColumnSpan="7"
+                 TextWrapping="Wrap"
+                 AcceptsReturn="True"/>
+        
+        <TextBlock x:Name="TextBlockError"
+                   Grid.Row="18"
+                   Grid.RowSpan="3"
+                   Grid.Column="0"
+                   Grid.ColumnSpan="5"
+                   Text="Error Log"
+                   TextWrapping="Wrap"                   
+                   Margin="0,5,5,0"
+                   Background="{StaticResource ErrorBlockBackgroundColor}"/>
+        
+        <Button x:Name="ButtonUpdate"
+                Grid.Row="19"
+                Grid.Column="6"
+                Content="Update"
+                FontWeight="Medium" 
+                BorderThickness="0"
+                Margin="2"
+                Style="{StaticResource RoundedCornerButtonStyle}"/>
+        <Button x:Name="ButtonPrev"
+                Grid.Row="20"
+                Grid.Column="5"
+                Content="Prev"
+                FontWeight="Medium"
+                BorderThickness="0"
+                Margin="2"
+                Style="{StaticResource RoundedCornerButtonStyle}"/>
+        <Button x:Name="ButtonNext"
+                Grid.Row="20"
+                Grid.Column="6"
+                Content="Next"
+                FontWeight="Medium"
+                Margin="2"
+                Style="{StaticResource RoundedCornerButtonStyle}"/>
+    </Grid>
+</Window>

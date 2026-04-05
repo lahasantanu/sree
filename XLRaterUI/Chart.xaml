@@ -1,0 +1,167 @@
+<Window x:Class="XLRaterUI.Chart"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:XLRaterUI"
+             mc:Ignorable="d" 
+             Title="Chart"  Height="700" Width="960" MaxHeight="780" MaxWidth="1200" Background="{DynamicResource B_Color_05}">
+    <Grid Margin="10" Background="{DynamicResource B_Color_05}">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1.5*"></ColumnDefinition>
+            <ColumnDefinition Width="0.5*"></ColumnDefinition>
+            <ColumnDefinition Width="1.5*"></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition Width="1.5*"></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="0.25*"></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition Height="0.25*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Label
+            Grid.Row="1"
+            Grid.Column="0"
+            Content="Select data range"
+            HorizontalAlignment="Right"
+            FontWeight="Medium"
+            Foreground="{DynamicResource F_Color_02}"/>
+        <TextBox
+            x:Name="TextBoxDataRange"
+            Grid.Row="1"
+            Grid.Column="1"
+            Grid.ColumnSpan="2"
+            Margin="5 0"/>
+        <Label
+            Grid.Row="1"
+            Grid.Column="4"
+            Content="Chart type"
+            HorizontalAlignment="Right"
+            FontWeight="Medium"
+            Foreground="{DynamicResource F_Color_02}"/>
+        <ComboBox
+            x:Name="ComboBoxChartType"
+            Grid.Row="1"
+            Grid.Column="5"
+            Grid.ColumnSpan="2"
+            Margin="5 0"
+            FontWeight="Medium">
+        </ComboBox>
+
+        <Label
+            Grid.Row="3"
+            Grid.Column="0"
+            VerticalAlignment="Bottom"
+            Content="Fields in selected range"
+            FontWeight="Medium"
+            Foreground="{DynamicResource F_Color_02}"/>
+        <ListBox
+            x:Name="ListBoxFields"
+            Grid.Row="4"
+            Grid.Column="0"
+            Grid.RowSpan="15"
+            Margin="0 0 0 5">
+        </ListBox>
+
+        <Rectangle
+            Grid.Row="3"
+            Grid.Column="2"
+            Grid.RowSpan="16"
+            Grid.ColumnSpan="5"
+            Fill="{DynamicResource B_Color_04}"
+            Margin="5"/>
+
+        <Label
+            Grid.Row="6"
+            Grid.Column="2"
+            Content="Series"
+            VerticalAlignment="Bottom"
+            Background="{DynamicResource B_Color_05}"
+            Margin="10 0 5 0"
+            FontWeight="Medium"
+            Foreground="{DynamicResource F_Color_02}"/>
+        <ListBox
+            x:Name="ListBoxSeries"
+            Grid.Row="7"
+            Grid.Column="2"
+            Grid.RowSpan="5"
+            Margin="10 0 5 0">
+        </ListBox>
+
+        <Image
+            x:Name="ImageChart"
+            Grid.Row ="4"
+            Grid.Column="3"
+            Grid.RowSpan="11"
+            Grid.ColumnSpan="4"
+            Margin="10">
+        </Image>
+
+        <Label
+            Grid.Row="16"
+            Grid.Column="4"
+            Content="Category"
+            VerticalAlignment="Bottom"
+            Background="{DynamicResource B_Color_05}"
+            Margin="5 0 0 0"
+            FontWeight="Medium"
+            Foreground="{DynamicResource F_Color_02}"/>
+        <ListBox
+            x:Name="ListBoxCategory"
+            Grid.Row="17"
+            Grid.Column="4"
+            Grid.RowSpan="2"
+            Margin="5 0 0 10">
+        </ListBox>
+        <Button
+            x:Name="ButtonSwitchAxis"
+            Grid.Row="17"
+            Grid.Column="2"
+            Grid.RowSpan="2"
+            Content ="Switch Axis"
+            Margin="10 20 5 10"
+            FontWeight="Medium"  BorderThickness="0,0,0,0"
+            Style="{DynamicResource RoundedCornerButtonStyle}">
+        </Button>
+        <CheckBox
+            x:Name="CheckBoxAddNameRange"
+            Grid.Row="16"
+            Grid.Column="5"
+            Grid.ColumnSpan="2"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"
+            Content="Add Name Range"
+            FontWeight="Medium"
+            Foreground="{DynamicResource F_Color_02}"/>
+        <TextBlock 
+            x:Name="TextBlockError"
+            Grid.Row="19"
+            Grid.Column="0"
+            Grid.RowSpan="2"
+            Grid.ColumnSpan="7"
+            TextWrapping="Wrap"
+            Background="{DynamicResource ErrorBlockBackgroundColor}"
+            Margin="0,5,5,0"/>
+    </Grid>
+</Window>

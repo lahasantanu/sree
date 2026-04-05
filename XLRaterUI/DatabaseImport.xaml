@@ -1,0 +1,241 @@
+<Window x:Class="XLRaterUI.DatabaseImport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+        xmlns:local="clr-namespace:XLRaterUI"
+        xmlns:configs="clr-namespace:XLRaterUI.Configs"
+        mc:Ignorable="d" 
+        Title="Database Import"  Height="600" Width="960" MaxHeight="780" MaxWidth="1200" Background="{DynamicResource B_Color_05}">
+    <Grid Margin="10" Background="{DynamicResource B_Color_05}">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Label
+            Grid.Row="0" 
+            Grid.Column="0"
+            Grid.ColumnSpan="2"
+            VerticalAlignment="Bottom"
+            Content="Database/File Type"
+            Foreground="{DynamicResource F_Color_02}"
+            FontWeight="Medium"/>
+        <ComboBox
+            x:Name ="ComboBoxDatabase"
+            Grid.Row="1" 
+            Grid.Column="0"
+            Grid.ColumnSpan="2"
+            FontWeight="Medium">
+            <ComboBoxItem>Excel</ComboBoxItem>
+            <ComboBoxItem>CSV</ComboBoxItem>
+            <ComboBoxItem>Text</ComboBoxItem>
+            <ComboBoxItem>XML</ComboBoxItem>
+            <ComboBoxItem>Access</ComboBoxItem>
+            <ComboBoxItem>Oracle</ComboBoxItem>
+        </ComboBox>
+        <Label
+            Grid.Row="0"
+            Grid.Column="5"
+            Grid.ColumnSpan="2"
+            VerticalAlignment="Bottom"
+            Content="Destination sheet"
+            Foreground="{DynamicResource F_Color_02}"
+            FontWeight="Medium"/>
+        <TextBox
+            x:Name="TextBoxDestinationSheet"
+            Grid.Row="1"
+            Grid.Column="5"
+            Grid.ColumnSpan="2"/>
+        <Grid
+            x:Name ="GridHeader"
+            Grid.Row="3"
+            Grid.Column="0"
+            Grid.ColumnSpan="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Label
+                Grid.Row="0" 
+                Grid.Column="0"
+                Grid.ColumnSpan="2"
+                HorizontalAlignment="Right"
+                Content ="Is column header present?"
+                Foreground="{DynamicResource F_Color_02}"
+                FontWeight="Medium"/>
+            <ComboBox
+                x:Name="ComboBoxHeader"
+                Grid.Row ="0"
+                Grid.Column="2"
+                Margin="2">
+                <ComboBoxItem IsSelected="True">Yes</ComboBoxItem>
+                <ComboBoxItem>No</ComboBoxItem>
+            </ComboBox>
+        </Grid>
+        <Grid
+            x:Name="GridText"
+            Grid.Row="3"
+            Grid.Column="2"
+            Grid.ColumnSpan="4">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Label
+                Grid.Column="0"
+                Content="Delimiter"
+                HorizontalAlignment="Right"
+                Foreground="{DynamicResource F_Color_02}"
+                FontWeight="Medium"/>
+            <TextBox
+                x:Name="TextBoxDelimiter"
+                Grid.Column="1"
+                Margin ="2"/>
+            <CheckBox
+                x:Name="CheckBoxImportAsText"
+                Grid.Column="2"
+                Grid.ColumnSpan="2"
+                Content="Import all data as Text"
+                VerticalAlignment="Center"
+                HorizontalAlignment="Center"
+                Visibility="Hidden"
+                IsChecked="False"/>
+        </Grid>
+
+        <Label
+            Grid.Row="5" 
+            Grid.Column="0"
+            Grid.ColumnSpan="6"
+            Margin="5 0"
+            VerticalAlignment="Bottom"
+            Content="Data source (connection string for Oracle / file path for Excel, Csv, Text file) "
+            Foreground="{DynamicResource F_Color_02}"
+            FontWeight="Medium"/>
+        <TextBox
+            x:Name="TextBoxDataSource"
+            Grid.Row ="6"
+            Grid.Column="0"
+            Grid.ColumnSpan="6"
+            Grid.RowSpan="4"
+            Margin="5 0"
+            TextWrapping="Wrap"
+            AcceptsReturn="True"/>
+        <Button
+            x:Name="ButtonBrowse"
+            Grid.Row ="6"
+            Grid.Column="6"
+            Grid.RowSpan="2"
+            Margin="5,5,5,0"
+            Content="Browse"
+            FontWeight="Medium" 
+            BorderThickness="0,0,0,0" 
+            Style="{StaticResource RoundedCornerButtonStyle}"/>
+        <Button
+            x:Name="ButtonAddCredential"
+            Grid.Row ="8"
+            Grid.Column="6"
+            Grid.RowSpan="2"
+            Margin="5,5,5,0"
+            Content="Add Credential"
+            FontWeight="Medium" 
+            BorderThickness="0,0,0,0" 
+            Style="{StaticResource RoundedCornerButtonStyle}"/>
+        <Label
+            Grid.Row="11"
+            Grid.Column="0"
+            Grid.ColumnSpan="6"
+            Margin="5 0"
+            VerticalAlignment="Bottom"
+            Content="Query"
+            Foreground="{DynamicResource F_Color_02}"
+            FontWeight="Medium"/>
+        <TextBox
+            x:Name="TextBoxQuery"
+            Grid.Row ="12"
+            Grid.Column="0"
+            Grid.ColumnSpan="6"
+            Grid.RowSpan="4"
+            Margin="5 0"
+            TextWrapping="Wrap"
+            AcceptsReturn="True"/>
+        <Button
+            x:Name="ButtonQueryBuilder"
+            Grid.Row ="14"
+            Grid.Column="6"
+            Grid.RowSpan="2"
+            Margin="5,5,5,0"
+            Content="Query builder"
+            FontWeight="Medium" 
+            BorderThickness="0,0,0,0" 
+            Style="{StaticResource RoundedCornerButtonStyle}"/>
+        <TextBlock
+            x:Name="TextBlockError"
+            Grid.Row="18"
+            Grid.Column="0"
+            Grid.RowSpan="3"
+            Grid.ColumnSpan="5"
+            Text="Error Log"
+            TextWrapping="Wrap"
+            Margin="0,5,5,0"
+            Background="{StaticResource ErrorBlockBackgroundColor}"/>
+        <Button
+            x:Name="ButtonUpdate"
+            Grid.Row="19"
+            Grid.Column="6"
+            Content="Update"
+            FontWeight="Medium" 
+            BorderThickness="0,0,0,0" 
+            Margin="2" 
+            Style="{StaticResource RoundedCornerButtonStyle}"/>
+        <Button
+            x:Name="ButtonPrev"
+            Grid.Row="20"
+            Grid.Column="5"
+            Content="Prev"
+            FontWeight="Medium" 
+            BorderThickness="0,0,0,0" 
+            Margin="2" 
+            Style="{StaticResource RoundedCornerButtonStyle}"/>
+        <Button
+            x:Name="ButtonNext"
+            Grid.Row="20"
+            Grid.Column="6"
+            Content="Next"
+            FontWeight="Medium" 
+            BorderThickness="0,0,0,0" 
+            Margin="2" 
+            Style="{StaticResource RoundedCornerButtonStyle}"/>
+
+    </Grid>
+</Window>

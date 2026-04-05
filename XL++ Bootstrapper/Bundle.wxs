@@ -1,0 +1,27 @@
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi"
+     xmlns:bal="http://schemas.microsoft.com/wix/BalExtension">
+
+	<Bundle
+		Name="XL++ Setup"
+		Manufacturer="XLRater Consulting Services"
+		Version="1.0.0.0"
+		UpgradeCode="2D43B35D-331E-46C0-BF4B-2F7CD227EA55"
+		IconSourceFile="Assets\XL.ico">
+
+		<BootstrapperApplicationRef Id="WixStandardBootstrapperApplication.RtfLicense">
+			<bal:WixStandardBootstrapperApplication
+				LicenseFile="Assets\EULA.rtf"
+				LogoFile="Assets\Banner.bmp"/>
+		</BootstrapperApplicationRef>
+
+		<Chain>
+
+			<MsiPackage
+				SourceFile="..\Installs\XL++SetUp.msi"
+				DisplayInternalUI="yes"/>
+
+		</Chain>
+
+	</Bundle>
+
+</Wix>
